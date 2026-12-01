@@ -33,9 +33,9 @@ marino_deaths_1911 = death_records(
                  ),
     *death_month(Month.JULY,
                  death(5, Gender.MALE, 7, 9, reviewed=False,
-                       deceased=person("Стефанъ"), age="полгода",
+                       deceased=person("Стефанъ"), age="½",
                        relatives=[relative(person("Григорій", "Петровъ", "Моисеевъ"), Relationship.FATHER)],
-                       comment="в книге «½»; родился 1 января того же года (ч. 1 м.№1)"),
+                       comment="родился 1 января того же года (ч. 1 м.№1)"),
                  ),
     defaults=RecordDefaults(residence="Марьино", status_male=PEASANT_MALE, status_female=PEASANT_FEMALE),
 )

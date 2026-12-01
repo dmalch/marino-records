@@ -35,7 +35,7 @@ marino_deaths_1897 = death_records(
                        relatives=[relative(person("Егоръ", "Ѳеодоровъ", "Зрюевъ"), Relationship.FATHER)],
                        comment="родился 1 ноября 1897 г. (м.№25) — прожил около двух недель; в графе у корешка «3 нед»"),
                  death(12, Gender.MALE, 26, 28, reviewed=False,
-                       deceased=person("Григорій"), age="1 год 6 мес",
+                       deceased=person("Григорій"), age="1½",
                        relatives=[relative(person("Павелъ", "Петровъ", "Калугинъ"), Relationship.FATHER)],
                        comment="в графе у корешка «1½» (штрих единицы сливается с дробью); родился 18 апреля 1896 г. близнецом Ивана (1896 м.№12–13)"),
                  death(18, Gender.FEMALE, 30, 1, b_month=Month.DECEMBER, reviewed=False,

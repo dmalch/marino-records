@@ -29,7 +29,7 @@ marino_deaths_1915 = death_records(
                  ),
     *death_month(Month.OCTOBER,
                  death(12, Gender.MALE, 3, 5, reviewed=False,
-                       deceased=person("Тимоѳей"), age="полгода",
+                       deceased=person("Тимоѳей"), age="½",
                        relatives=[relative(person("Николай", "Павловъ", "Калугинъ"), Relationship.FATHER)],
                        comment="в книге «½»; но Тимоѳей этой четы родился 20.01.1914 (1914 м.№3) — ему шёл второй год, а другого Тимоѳея у них в книге 1915 г. нет; возраст оставлен как в подлиннике"),
                  ),

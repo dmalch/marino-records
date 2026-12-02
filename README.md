@@ -19,6 +19,7 @@
 - [Литература](Марьино/docs/literature.md)
 - [Хронология](Марьино/docs/timeline.md)
 - [Словарь](Марьино/docs/glossary.md)
+- [Карты](Марьино/docs/maps.md)
 
 ## Источники
 
@@ -38,7 +39,7 @@
 Нужны Python 3.14 и, лучше, [uv](https://docs.astral.sh/uv/).
 
 ```bash
-make bootstrap   # .venv и verso v0.1.60
+make bootstrap   # .venv и verso v0.1.61
 make check       # линтер DSL и выгрузка записей в JSON (records/)
 ```
 

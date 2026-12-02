@@ -13,13 +13,13 @@
 
 - [История](Марьино/docs/history.md)
 - [Места](Марьино/docs/places.md)
+- [Карты](Марьино/docs/maps.md)
 - [Владельцы и сословия](Марьино/docs/landowners.md)
 - [Фамилии и имена](Марьино/docs/naming.md)
 - [Архивы](Марьино/docs/archives.md)
 - [Литература](Марьино/docs/literature.md)
 - [Хронология](Марьино/docs/timeline.md)
 - [Словарь](Марьино/docs/glossary.md)
-- [Карты](Марьино/docs/maps.md)
 
 ## Источники
 

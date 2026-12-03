@@ -5,8 +5,8 @@ type: dataset
 title: "Метрические книги и ревизии деревни Марьино"
 authors:
   - name: "dmalch"
-version: "2f1a789d5"
-date-released: "2026-12-02"
+version: "f7970b7dd"
+date-released: "2026-12-03"
 license: CC-BY-4.0
 repository-code: "https://github.com/dmalch/marino-records"
 url: "https://dmalch.github.io/marino-records/"

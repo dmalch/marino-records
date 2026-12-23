@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, MESHCHANIN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.279 д.65 (Сергиевская церковь с. Эммануиловка, 1914).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.65 (Сергиевская церковь с. Эммануиловка, 1914).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1914 = birth_records(
     "ГАРО", "627", "279", "65", "Эммануиловка", "Сергиевская", 1914,
     *birth_month(Month.JANUARY,
@@ -12,7 +12,7 @@ marino_births_1914 = birth_records(
                        mother=person("Евдокія", "Михайлова"),
                        god_parent1=person("Василий", "Павловъ", "Калугинъ"),
                        god_parent2=person("Анастасія", "Павлова", "Зрюева")),
-                 birth(4, Gender.MALE, 25, 25,
+                 birth(4, Gender.MALE, 25, 25, reviewed=False,
                        child=person("Григорий"),
                        father=person("Иван", "Михайлов", "Свищев"),
                        mother=person("Ирина", "Семенова"),
@@ -68,13 +68,13 @@ marino_births_1914 = birth_records(
                        mother=person("Евдокія", "Андреева"),
                        god_parent1=person("Яковъ", "Даниловъ", "Головачевъ"),
                        god_parent2=person("Екатерина", "Андреева", "Самодурова", status=MAIDEN, comment="деревня названа одна на обоих восприемников — «Той же деревни»; по отчеству и фамилии, вероятно, сестра матери из Желаннаго (венчание №2 того же года)")),
-                 birth(21, Gender.FEMALE, 7, 8,
+                 birth(21, Gender.FEMALE, 7, 8, reviewed=False,
                        child=person("Матрона"),
                        father=person("Василий", "Иванов", "Мыльников"),
                        mother=person("Евдокия", "Григорьева"),
                        god_parent1=person("Николай", "Павлов", "Брыков", residence="Алеменево"),
                        god_parent2=person("Пелагея", "Павлова", "Брыкова", residence="Алеменево")),
-                 birth(23, Gender.FEMALE, 22, 23,
+                 birth(23, Gender.FEMALE, 22, 23, reviewed=False,
                        child=person("Екатерина"),
                        father=person("Егор", "Иванов", "Мыльников"),
                        mother=person("Татьяна", "Тимофеева"),
@@ -94,7 +94,7 @@ marino_births_1914 = birth_records(
                        god_parent2=person("Дарія", "Васильева", "Кешинкова", status=MAIDEN, comment="фамилия читается неуверенно («К?ш?нкова»); деревня названа одна на обоих восприемников — «Деревни Марьиной»; в ч. 3 того же года — мануиловский Василий Григорьевъ К…нковъ")),
                  ),
     *birth_month(Month.DECEMBER,
-                 birth(28, Gender.FEMALE, 6, 7,
+                 birth(28, Gender.FEMALE, 6, 7, reviewed=False,
                        child=person("Татьяна"),
                        father=person("Василий", "Семенов", "Мыльников"),
                        mother=person("Татьяна", "Павлова"),

@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.279 д.27 (Сергиевская церковь с. Эммануиловка, 1910).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.27 (Сергиевская церковь с. Эммануиловка, 1910).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1910 = birth_records(
     "ГАРО", "627", "279", "27", "Эммануиловка", "Сергиевская", 1910,
     *birth_month(Month.JANUARY,
@@ -14,13 +14,13 @@ marino_births_1910 = birth_records(
                        god_parent2=person("Анна", "Васильева", "Калугина", status=MAIDEN)),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(1, Gender.FEMALE, 1, 1,
+                 birth(1, Gender.FEMALE, 1, 1, reviewed=False,
                        child=person("Анна"),
                        father=person("Алексей", "Иоакимов", "Коржавин"),
                        mother=person("Анна", "Егорова"),
                        god_parent1=person("Антон", "Егоров", last_name_orig="?ев", comment="фамилия обрезана/неразборчива"),
                        god_parent2=person("Варвара", "Николаева", "Коржавина")),
-                 birth(7, Gender.MALE, 11, 13,
+                 birth(7, Gender.MALE, 11, 13, reviewed=False,
                        child=person("Тимофей"),
                        father=person("Феодор", "Васильев", "Черкасов"),
                        mother=person("Матрона", "Севастьянова"),
@@ -84,7 +84,7 @@ marino_births_1910 = birth_records(
                        mother=person("Параскева", "Григорьева"),
                        god_parent1=person("Николай", "?", "Воробьевъ", comment="отчество в корешке"),
                        god_parent2=person("Ксенія", "Климентова", "Кузнецова", comment="деревня названа одна на обоих восприемников — «Деревни Марьиной»; по отчеству и фамилии, вероятно, сестра отца из Жданной")),
-                 birth(25, Gender.MALE, 15, 16,
+                 birth(25, Gender.MALE, 15, 16, reviewed=False,
                        child=person("Иоанн"),
                        father=person("Василий", "Иванов", "Мыльников"),
                        mother=person("Евдокия", "Григорьева"),

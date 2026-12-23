@@ -1,6 +1,6 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1942 г. (выбытие/прибытие в часть, пропажа без вести).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1942 г. (выбытие/прибытие в часть, пропажа без вести).
 
 marino_external_sources_1942 = external_source_records(
     "Марьино",
@@ -17,7 +17,7 @@ marino_external_sources_1942 = external_source_records(
         archive="ЦАМО",
         fund="6108",
         inventory="82737",
-        case="2",
+        case="2", reviewed=False,
     ),
     wwii_record(
         person("Иван", "Васильевич", "Мыльников", residence="Марьино"),
@@ -38,7 +38,7 @@ marino_external_sources_1942 = external_source_records(
         comment=(
             "Первичное место захоронения: Калининская обл., Великолукский р-н, д. Смоляниново. "
             "Жена: Мыльникова С. В."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино", occupation="колхозник"),
@@ -56,7 +56,7 @@ marino_external_sources_1942 = external_source_records(
         case="35",
         comment=(
             "Жена по карте: «Татьяна Иакимовна?»."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Павел", "Иванович", "Мыльников", residence="Марьино"),
@@ -77,7 +77,7 @@ marino_external_sources_1942 = external_source_records(
         case="152",
         comment=(
             "Жена: Мыльникова Александра Ивановна. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Павел", "Иванович", "Мыльников", residence="Марьино"),
@@ -96,7 +96,7 @@ marino_external_sources_1942 = external_source_records(
         case="597",
         comment=(
             "Жена: Мыльникова Александра Ивановна. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино", occupation="колхозник"),
@@ -115,7 +115,7 @@ marino_external_sources_1942 = external_source_records(
         comment=(
             "Куда выбыл: 55 армия. "
             "Жена по карте: «Мыльникова Т. И.». "
-        )
+        ), reviewed=False
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -130,7 +130,7 @@ marino_external_sources_1942 = external_source_records(
         archive="ЦАМО",
         fund="32981",
         inventory="81020с",
-        case="17",
+        case="17", reviewed=False,
     ),
     wwii_record(
         person("Иван", "Иванович", "Мыльников", residence="Марьино"),
@@ -150,7 +150,7 @@ marino_external_sources_1942 = external_source_records(
         case="404",
         comment=(
             "Жена: Мыльникова Анна Андреевна. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Михаил", "Алексеевич", "Коржавин", residence="Марьино"),
@@ -168,7 +168,7 @@ marino_external_sources_1942 = external_source_records(
         case="114",
         comment=(
             "Куда выбыл: 1 отдельная рота медусиления."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Михаил", "Алексеевич", "Коржавин", residence="Марьино", occupation="чернорабочий"),
@@ -185,7 +185,7 @@ marino_external_sources_1942 = external_source_records(
         case="19",
         comment=(
             "Откуда прибыл: эвакуационный госпиталь 3009. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
@@ -200,10 +200,10 @@ marino_external_sources_1942 = external_source_records(
         archive="ЦАМО",
         fund="48 ЗТТБС",
         inventory="410183с",
-        case="3",
+        case="3", reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Василий", "Иванович", "Головачев", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie51544145/",

@@ -2,9 +2,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MAIDEN, TEMP_OBLIGED_PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Sureties from Марьино are mostly written without a village; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-02.
+# ai: Sureties from Марьино are mostly written without a village; the default residence stands for them.
 marino_marriages_1864 = marriage_records(
     "ГАРО", "627", "255", "677", "Эммануиловка", "Сергиевская", 1864,
     *marriage_month(Month.FEBRUARY,
@@ -24,7 +24,7 @@ marino_marriages_1864 = marriage_records(
                              witness2=person("Тимоѳей", "Барисовъ", "Калугинъ", side=Side.GROOM),
                              witness3=person("Ѳеодоръ", "Захаровъ", "Зрюевъ", side=Side.BRIDE),
                              witness4=person("Яковъ", "Яковлевъ", "Калугинъ", side=Side.BRIDE)),
-                    marriage(7, 26,
+                    marriage(7, 26, reviewed=False,
                              groom=person("Егор", "Яковлев", "Мыльников"), groom_age=18, groom_marriage_num=1,
                              bride=person("Пелагея", "Александрова", "Шелинова", residence="Алеменево"), bride_age=19,
                              witness1=person("Иван", "Савельев", "Грикин"),

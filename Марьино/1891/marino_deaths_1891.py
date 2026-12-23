@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLD, COLIC, COUGH, SUFFOCATION, WHOOPING_COUGH
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, SOLDIER
 
-# Source: ГАРО ф.627 оп.255 д.378 (Сергиевская церковь с. Эммануиловка, 1891).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.378 (Сергиевская церковь с. Эммануиловка, 1891).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1891 = death_records(
     "ГАРО", "627", "255", "378", "Эммануиловка", "Сергиевская", 1891,
     *death_month(Month.JANUARY,
@@ -46,7 +46,7 @@ marino_deaths_1891 = death_records(
                        relatives=[relative(person("Павелъ", "Петровъ", "Калугинъ"), Relationship.FATHER)],
                        cause_of_death=WHOOPING_COUGH,
                        comment="родилась 13 марта 1891 г. (ж.№13); в графе лет у корешка видна «4», единица не читается"),
-                 death(19, Gender.FEMALE, 7, 8,
+                 death(19, Gender.FEMALE, 7, 8, reviewed=False,
                        deceased=person("Стефанида"), age="1 мес",
                        relatives=[relative(person("Иван", "Димитриев", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),

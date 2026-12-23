@@ -4,10 +4,10 @@ from verso.ru.dsl.causes_of_death import (COLD, COLIC, CONSUMPTION, DIARRHEA, OL
                                           SUFFOCATION)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW, SOLDIER, SOLDIER_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.327 (Сергиевская церковь с. Эммануиловка, 1886).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Part 3 was photographed on the verso pages only; a cause cut by the frame edge is
-# given as far as it is visible.
+# ai: Source: ГАРО ф.627 оп.255 д.327 (Сергиевская церковь с. Эммануиловка, 1886).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Part 3 was photographed on the verso pages only; a cause cut by the frame edge is
+# ai: given as far as it is visible.
 marino_deaths_1886 = death_records(
     "ГАРО", "627", "255", "327", "Эммануиловка", "Сергиевская", 1886,
     *death_month(Month.MARCH,
@@ -36,7 +36,7 @@ marino_deaths_1886 = death_records(
                        deceased=person("Ѳеодоръ"), age=5,
                        relatives=[relative(person("Сергій", "Яковлевъ", "Швейкинъ"), Relationship.FATHER)],
                        cause_of_death=COLD, comment="«отъ прос…» — обрезано краем кадра"),
-                 death(10, Gender.MALE, 25, 26,
+                 death(10, Gender.MALE, 25, 26, reviewed=False,
                        deceased=person("Николай"), age=1,
                        relatives=[relative(person("Иван", "Димитриев", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),

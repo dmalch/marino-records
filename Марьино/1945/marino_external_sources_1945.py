@@ -1,6 +1,6 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1945 г. (награждения по итогам войны).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1945 г. (награждения по итогам войны).
 
 marino_external_sources_1945 = external_source_records(
     "Марьино",
@@ -21,7 +21,7 @@ marino_external_sources_1945 = external_source_records(
         fund="33",
         inventory="686196",
         case="5172",
-        archive_location="шкаф 60, ящик 2",
+        archive_location="шкаф 60, ящик 2", reviewed=False,
     ),
     wwii_record(
         person("Александр", "Михайлович", "Коржавин", residence="Марьино"),
@@ -39,7 +39,7 @@ marino_external_sources_1945 = external_source_records(
         archive="ЦАМО",
         fund="33",
         inventory="686196",
-        case="3696",
+        case="3696", reviewed=False,
     ),
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
@@ -51,7 +51,7 @@ marino_external_sources_1945 = external_source_records(
         award="Медаль «За победу над Германией в Великой Отечественной войне 1941–1945 гг.»",
         date=EventDate(1945, Month.MAY, 9),
         archive="ЦАМО",
-        archive_location="шкаф 43, ящик 15",
+        archive_location="шкаф 43, ящик 15", reviewed=False,
     ),
     wwii_record(
         person("Александр", "Михайлович", "Коржавин", residence="Марьино"),
@@ -69,7 +69,7 @@ marino_external_sources_1945 = external_source_records(
         archive="ЦАМО",
         fund="33",
         inventory="687572",
-        case="528",
+        case="528", reviewed=False,
     ),
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
@@ -90,7 +90,7 @@ marino_external_sources_1945 = external_source_records(
         archive="ЦАМО",
         fund="33",
         inventory="687572",
-        case="511",
+        case="511", reviewed=False,
     ),
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
@@ -101,10 +101,10 @@ marino_external_sources_1945 = external_source_records(
         award="Медаль «За взятие Кенигсберга»",
         date=EventDate(1945, Month.JUNE, 9),
         archive="ЦАМО",
-        archive_location="шкаф 43, ящик 15",
+        archive_location="шкаф 43, ящик 15", reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Алексей", "Алексеевич", "Калугин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1371535197/",

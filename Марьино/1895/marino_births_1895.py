@@ -1,9 +1,9 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.425 (Сергиевская церковь с. Эммануиловка, 1895).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.425 (Сергиевская церковь с. Эммануиловка, 1895).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1895 = birth_records(
     "ГАРО", "627", "255", "425", "Эммануиловка", "Сергиевская", 1895,
     *birth_month(Month.JANUARY,
@@ -23,7 +23,7 @@ marino_births_1895 = birth_records(
                        god_parent2=person("Параскева", "Григорьева", "Телѣгина", comment="в книге «Телегина»")),
                  ),
     *birth_month(Month.MAY,
-                 birth(24, Gender.FEMALE, 8, 9,
+                 birth(24, Gender.FEMALE, 8, 9, reviewed=False,
                        child=person("Лукерья"),
                        father=person("Даниил", "Димитриев", "Головачев"),
                        mother=person("Васса", "Ефимова"),
@@ -31,10 +31,10 @@ marino_births_1895 = birth_records(
                        god_parent2=person("Александра", "Михайлова", "Каржавина")),
                  ),
     *birth_month(Month.JULY,
-                 birth(15, Gender.MALE, 9, 11,
+                 birth(15, Gender.MALE, 9, 11, reviewed=False,
                        child=person("Гаврил"),
                        father=person("Василий", "Степанов", "Черкасов"),
-                       mother=person("Татиана", "Акимова"), # в девичестве Коржавина
+                       mother=person("Татиана", "Акимова"), # ai: в девичестве Коржавина
                        god_parent1=person("Димитрий", "Акимов", "Каржавин"),
                        god_parent2=person("Елена", "Степанова", "Черкасова", status=MAIDEN)),
                  ),

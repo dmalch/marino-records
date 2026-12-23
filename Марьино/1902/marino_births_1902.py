@@ -2,12 +2,12 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, PRIEST,
                                    PRIVATE_SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.518 (Сергиевская церковь с. Эммануиловка, 1902).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.518 (Сергиевская церковь с. Эммануиловка, 1902).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1902 = birth_records(
     "ГАРО", "627", "255", "518", "Эммануиловка", "Сергиевская", 1902,
     *birth_month(Month.JANUARY,
-                 birth(1, Gender.MALE, 5, 8,
+                 birth(1, Gender.MALE, 5, 8, reviewed=False,
                        child=person("Иоанн"),
                        father=person("Захария", "Назариев", "Калугин"),
                        mother=person("Екатерина", "Тимофеева"),
@@ -15,10 +15,10 @@ marino_births_1902 = birth_records(
                        god_parent2=person("Татьяна", "Тимофеева", "Мыльникова")),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(3, Gender.MALE, 2, 3,
+                 birth(3, Gender.MALE, 2, 3, reviewed=False,
                        child=person("Симеон"),
                        father=person("Андрей", "Георгиев", "Зрюев"),
-                       mother=person("Анастасия", "Иоаннова"), # в девичестве Мыльникова
+                       mother=person("Анастасия", "Иоаннова"), # ai: в девичестве Мыльникова
                        god_parent1=person("Василий", "Иоакимов", "Мыльников"),
                        god_parent2=person("Акилина", "Георгиева", "Зрюева", status=MAIDEN)),
                  birth(2, Gender.MALE, 2, 3, reviewed=False,
@@ -43,7 +43,7 @@ marino_births_1902 = birth_records(
                        god_parent2=person("Татіана", "Севастіанова", "Оськина", residence="Важная")),
                  ),
     *birth_month(Month.APRIL,
-                 birth(6, Gender.MALE, 12, 15,
+                 birth(6, Gender.MALE, 12, 15, reviewed=False,
                        child=person("Василий"),
                        father=person("Никита", "Григорьев", "Телегин"),
                        mother=person("Екатерина", "Петрова"),
@@ -93,7 +93,7 @@ marino_births_1902 = birth_records(
                        god_parent2=person("Екатерина", "Васильева", "Головачева", comment="«деревни Марьиной крестьянка»")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(20, Gender.MALE, 19, 21,
+                 birth(20, Gender.MALE, 19, 21, reviewed=False,
                        child=person("Григорий"),
                        father=person("Алексей", "Иоакимов", "Коржавин"),
                        mother=person("Анна", "Георгиева"),

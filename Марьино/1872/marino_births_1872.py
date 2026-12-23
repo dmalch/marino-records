@@ -3,10 +3,10 @@ from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE,
                                    PEASANT_WIDOW, PEASANT_WIFE, PRIEST, PROPRIETOR_PEASANT_MALE,
                                    SOLDIER, SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
-# This book writes the godparents' village; «Тойже деревни» is Марьино.
+# ai: Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-07.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: This book writes the godparents' village; «Тойже деревни» is Марьино.
 marino_births_1872 = birth_records(
     "ГАРО", "627", "255", "201", "Эммануиловка", "Сергиевская", 1872,
     *birth_month(Month.JANUARY,

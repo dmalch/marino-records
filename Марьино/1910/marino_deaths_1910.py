@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import FEVER
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, WIDOW
 
-# Source: ГАРО ф.627 оп.279 д.27 (Сергиевская церковь с. Эммануиловка, 1910).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.27 (Сергиевская церковь с. Эммануиловка, 1910).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1910 = death_records(
     "ГАРО", "627", "279", "27", "Эммануиловка", "Сергиевская", 1910,
     *death_month(Month.MARCH,
@@ -26,13 +26,13 @@ marino_deaths_1910 = death_records(
                        comment="крещена 24 июня того же года (ч. 1 ж.№9); графа возраста в корешке"),
                  ),
     *death_month(Month.AUGUST,
-                 death(6, Gender.MALE, 29, 30,
+                 death(6, Gender.MALE, 29, 30, reviewed=False,
                        deceased=person("Павел"), age=18,
                        relatives=[relative(person("Иван", "Димитриев", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=FEVER),
                  ),
     *death_month(Month.OCTOBER,
-                 death(15, Gender.FEMALE, 3, 4,
+                 death(15, Gender.FEMALE, 3, 4, reviewed=False,
                        deceased=person("Екатерина"),
                        relatives=[relative(person("Семен", "Иванов", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=FEVER),
@@ -44,7 +44,7 @@ marino_deaths_1910 = death_records(
                        comment="графа возраста в корешке"),
                  ),
     *death_month(Month.NOVEMBER,
-                 death(19, Gender.FEMALE, 24, 26,
+                 death(19, Gender.FEMALE, 24, 26, reviewed=False,
                        deceased=person("Матрона", "Яковлева", "Мыльникова", status=WIDOW),
                        cause_of_death="от ожогов"),
                  ),

@@ -3,9 +3,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE,
                                    PROPRIETOR_PEASANT_MALE, SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
 marino_marriages_1874 = marriage_records(
     "ГАРО", "627", "255", "213", "Эммануиловка", "Сергиевская", 1874,
     *marriage_month(Month.APRIL,
@@ -16,14 +16,14 @@ marino_marriages_1874 = marriage_records(
                              witness2=person("Никита", "Михѣевъ", "Мазаевъ", side=Side.GROOM),
                              witness3=person("Димитрій", "Григорьевъ", "Головачевъ", side=Side.BRIDE),
                              witness4=person("Иванъ", "Сергѣевъ", "Моринъ", side=Side.BRIDE)),
-                    marriage(9, 7,
+                    marriage(9, 7, reviewed=False,
                              groom=person("Алексей", "Михайлов", "Головачев"), groom_marriage_num=1, groom_age=18,
                              bride=person("Евдокия", "Димитриева", "Мыльникова"), bride_age=18,
                              witness1=person("Михаил", "Ефимов", "Воробьев"),
                              witness2=person("Иван", "Васильев", "Головачев", status=SOLDIER),
                              witness3=person("Даниил", "Феодоров", "Головачев"),
                              witness4=person("Антип", "Степанов", "Галушкин")),
-                    marriage(10, 7,
+                    marriage(10, 7, reviewed=False,
                              groom=person("Семен", "Иванов", "Мыльников"), groom_marriage_num=1, groom_age=18,
                              bride=person("Наталья", "Васильева", "Моисеева"), bride_age=18,
                              witness1=person("Иван", "Спиридонов", last_name_orig="?", residence="Мануилово"),

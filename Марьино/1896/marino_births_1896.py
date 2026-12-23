@@ -1,14 +1,14 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, SOLDIER
 
-# Source: ГАРО ф.627 оп.255 д.436 (Сергиевская церковь с. Эммануиловка, 1896).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# The scribe writes no village for godparents and sureties; the default residence stands
-# for them, with a comment where another year names a different village.
+# ai: Source: ГАРО ф.627 оп.255 д.436 (Сергиевская церковь с. Эммануиловка, 1896).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: The scribe writes no village for godparents and sureties; the default residence stands
+# ai: for them, with a comment where another year names a different village.
 marino_births_1896 = birth_records(
     "ГАРО", "627", "255", "436", "Эммануиловка", "Сергиевская", 1896,
     *birth_month(Month.FEBRUARY,
-                 birth(2, Gender.FEMALE, 8, 11,
+                 birth(2, Gender.FEMALE, 8, 11, reviewed=False,
                        child=person("Анна"),
                        father=person("Иван", "Михайлов", "Свищев"),
                        mother=person("Ирина", "Николаева"),
@@ -16,12 +16,12 @@ marino_births_1896 = birth_records(
                        god_parent2=person("Мария", "Гаврилова", "Мыльникова")),
                  ),
     *birth_month(Month.MARCH,
-                 birth(6, Gender.FEMALE, 30, 31,
+                 birth(6, Gender.FEMALE, 30, 31, reviewed=False,
                        child=person("Мария"),
                        father=person("Димитрий", "Акимов", "Каржавин"),
-                       mother=person("Александра", "Михайлова"), # в девичестве Головачева
+                       mother=person("Александра", "Михайлова"), # ai: в девичестве Головачева
                        god_parent1=person("Андрей", "Михайлов", "Головачев"),
-                       god_parent2=person("Александра", "Акимова", "Рышкина")), # в девичестве Коржавина
+                       god_parent2=person("Александра", "Акимова", "Рышкина")), # ai: в девичестве Коржавина
                  ),
     *birth_month(Month.APRIL,
                  birth(12, Gender.MALE, 18, 18, reviewed=False,
@@ -38,10 +38,10 @@ marino_births_1896 = birth_records(
                        god_parent2=person("Анастасія", "Іосифова", "Воронина", comment="деревня не названа; в 1898 г. (м.№41) Анастасія Осипова — жена Василія Григорьева Воронина из Важной")),
                  ),
     *birth_month(Month.JUNE,
-                 birth(10, Gender.FEMALE, 17, 20,
+                 birth(10, Gender.FEMALE, 17, 20, reviewed=False,
                        child=person("Акилина"),
                        father=person("Григорий", "Петров", "Моисеев"),
-                       mother=person("Дария", "Акимова"), # в девичестве Коржавина
+                       mother=person("Дария", "Акимова"), # ai: в девичестве Коржавина
                        god_parent1=person("Алексей", "Акимов", "Коржавин"),
                        god_parent2=person("Стефанида", "Петрова", "Мыльникова")),
                  ),
@@ -62,7 +62,7 @@ marino_births_1896 = birth_records(
                        god_parent2=person("Анастасія", "Захарова", "Воробьева")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(26, Gender.MALE, 5, 8,
+                 birth(26, Gender.MALE, 5, 8, reviewed=False,
                        child=person("Михаил"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),

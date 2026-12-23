@@ -2,9 +2,9 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW,
                                    PEASANT_WIFE, SOLDIER, SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.396 (Сергиевская церковь с. Эммануиловка, 1893).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.396 (Сергиевская церковь с. Эммануиловка, 1893).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1893 = birth_records(
     "ГАРО", "627", "255", "396", "Эммануиловка", "Сергиевская", 1893,
     *birth_month(Month.JANUARY,
@@ -27,7 +27,7 @@ marino_births_1893 = birth_records(
                        mother=person("Стефанида", "Тимоѳеева"),
                        god_parent1=person("Григорій", "Петровъ", "Моисеевъ"),
                        god_parent2=person("Анна", "Петрова", "Моисеева", status=MAIDEN)),
-                 birth(11, Gender.FEMALE, 27, 28,
+                 birth(11, Gender.FEMALE, 27, 28, reviewed=False,
                        child=person("Евдокия"),
                        father=person("Феодор", "Васильев", "Моисеев"),
                        mother=person("Агрипина", "Егорова"),
@@ -65,10 +65,10 @@ marino_births_1893 = birth_records(
                        mother=person("Анисія", "Петрова"),
                        god_parent1=person("Василій", "Михайловъ", "Воробьевъ"),
                        god_parent2=person("Евдокія", "Степанова", "Воробьева", status=SOLDIER_WIFE)),
-                 birth(31, Gender.FEMALE, 25, 28,
+                 birth(31, Gender.FEMALE, 25, 28, reviewed=False,
                        child=person("Анисия"),
                        father=person("Иван", "Петров", "Кукушкин", residence="Мануилово", comment="отчество частично неразборчиво: «[Пет]ров»"),
-                       mother=person("Анастасия", "Иванова"), # в девичестве Мыльникова
+                       mother=person("Анастасия", "Иванова"), # ai: в девичестве Мыльникова
                        god_parent1=person("Егор", "Иванов", "Мыльников"),
                        god_parent2=person("Стефанида", "Петрова", "Кукушкина", status=MAIDEN)),
                  ),

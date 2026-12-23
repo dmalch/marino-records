@@ -1,10 +1,10 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.487 (Эммануиловка parish metric book, 1900).
-# Parish: Сергиевская церковь с. Эммануиловка (Шацкий уезд); its приход covered
-# Марьино along with Важная and Жданная.
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.487 (Эммануиловка parish metric book, 1900).
+# ai: Parish: Сергиевская церковь с. Эммануиловка (Шацкий уезд); its приход covered
+# ai: Марьино along with Важная and Жданная.
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1900 = birth_records(
     "ГАРО", "627", "255", "487", "Эммануиловка", "Сергиевская", 1900,
     *birth_month(Month.JANUARY,
@@ -16,7 +16,7 @@ marino_births_1900 = birth_records(
                        god_parent2=person("Татіана", "Петрова", "Рожкова", residence="Важная")),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(5, Gender.FEMALE, 5, 6,
+                 birth(5, Gender.FEMALE, 5, 6, reviewed=False,
                        child=person("Мария"),
                        father=person("Георгий", "Феодоров", "Зрюев"),
                        mother=person("Анастасия", "Петрова"),
@@ -82,19 +82,19 @@ marino_births_1900 = birth_records(
                        god_parent2=person("Анастасія", "Даніилова", residence="Завидная", comment="фамилия читается неуверенно («К?ш?нова» / «Б?ш?нова») — не записана")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(40, Gender.MALE, 3, 5,
+                 birth(40, Gender.MALE, 3, 5, reviewed=False,
                        child=person("Павел"),
                        father=person("Андрей", "Георгиев", "Зрюев"),
-                       mother=person("Анастасия", "Иоаннова"), # в девичестве Мыльникова
+                       mother=person("Анастасия", "Иоаннова"), # ai: в девичестве Мыльникова
                        god_parent1=person("Василий", "Иоаннов", "Мыльников"),
                        god_parent2=person("Акилина", "Георгиева", "Зрюева", status=MAIDEN)),
-                 birth(45, Gender.MALE, 24, 26,
+                 birth(45, Gender.MALE, 24, 26, reviewed=False,
                        child=person("Георгий"),
                        father=person("Сергей", "Иаковлев", "Швейкин"),
                        mother=person("Татьяна", "Григорьева"),
                        god_parent1=person("Иоанн", "Сергеев", "Швейкин"),
                        god_parent2=person("Александра", "Сергеева", "Мыльникова")),
-                 birth(31, Gender.FEMALE, 27, 28,
+                 birth(31, Gender.FEMALE, 27, 28, reviewed=False,
                        child=person("Варвара"),
                        father=person("Николай", "Георгиев", "Мыльников"),
                        mother=person("Стефанида", "Петрова"),
@@ -114,13 +114,13 @@ marino_births_1900 = birth_records(
                        god_parent2=person("Евдокія", "Андреева", "Иничкова", residence="Важная", status=MAIDEN)),
                  ),
     *birth_month(Month.DECEMBER,
-                 birth(49, Gender.MALE, 12, 14,
+                 birth(49, Gender.MALE, 12, 14, reviewed=False,
                        child=person("Павел"),
                        father=person("Захарий", "Назаров", "Калугин"),
                        mother=person("Екатерина", "Тимофеева"),
                        god_parent1=person("Феодор", "Максимов", "Махонин", residence="Боголюбовка"),
                        god_parent2=person("Татьяна", "Тимофеева", "Мыльникова")),
-                 birth(50, Gender.MALE, 16, 17,
+                 birth(50, Gender.MALE, 16, 17, reviewed=False,
                        child=person("Михаил"),
                        father=person("Алексей", "Иоакимов", "Коржавин"),
                        mother=person("Анна", "Георгиева"),

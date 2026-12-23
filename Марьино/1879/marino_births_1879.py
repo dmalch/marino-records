@@ -2,13 +2,13 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_SPOUSE,
                                    PEASANT_WIFE, RETIRED_SOLDIER, SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.252 (Сергиевская церковь с. Эммануиловка, 1879).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# This book writes the godparents' village («Той же деревни»).
+# ai: Source: ГАРО ф.627 оп.255 д.252 (Сергиевская церковь с. Эммануиловка, 1879).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: This book writes the godparents' village («Той же деревни»).
 marino_births_1879 = birth_records(
     "ГАРО", "627", "255", "252", "Эммануиловка", "Сергиевская", 1879,
     *birth_month(Month.JANUARY,
-                 birth(2, Gender.FEMALE, 7, 8,
+                 birth(2, Gender.FEMALE, 7, 8, reviewed=False,
                        child=person("Татьяна"),
                        father=person("Яков", "Иванов", "Жарков"),
                        mother=person("Надежда", "Лукьянова"),

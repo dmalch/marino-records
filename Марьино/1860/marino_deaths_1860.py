@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLD, HERNIA, SUFFOCATION
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.165 (Сергиевская церковь с. Эммануиловка, 1860).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.165 (Сергиевская церковь с. Эммануиловка, 1860).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-01.
 marino_deaths_1860 = death_records(
     "ГАРО", "627", "255", "165", "Эммануиловка", "Сергиевская", 1860,
     *death_month(Month.MAY,
@@ -25,7 +25,7 @@ marino_deaths_1860 = death_records(
                        cause_of_death=COLD, comment="второй за две недели «Павла Калугина сынъ Григорій» (ср. м.№5 22.07.1860)"),
                  ),
     *death_month(Month.DECEMBER,
-                 death(16, Gender.FEMALE, 1, 3,
+                 death(16, Gender.FEMALE, 1, 3, reviewed=False,
                        deceased=person("Феврония", "Дмитриева"), age=61,
                        relatives=[relative(person("Арефий", last_name_orig="Мыльников"), Relationship.HUSBAND)],
                        cause_of_death=SUFFOCATION),

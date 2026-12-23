@@ -2,9 +2,9 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (DYACHOK, MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE,
                                    SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.378 (Сергиевская церковь с. Эммануиловка, 1891).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.378 (Сергиевская церковь с. Эммануиловка, 1891).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1891 = birth_records(
     "ГАРО", "627", "255", "378", "Эммануиловка", "Сергиевская", 1891,
     *birth_month(Month.JANUARY,
@@ -46,7 +46,7 @@ marino_births_1891 = birth_records(
                        god_parent2=person("Анастасія", "Ѳеодорова", "Зрюева", status=MAIDEN)),
                  ),
     *birth_month(Month.OCTOBER,
-                 birth(18, Gender.MALE, 2, 3,
+                 birth(18, Gender.MALE, 2, 3, reviewed=False,
                        child=person("Сергей"),
                        father=person("Иван", "Егоров", "Телегин"),
                        mother=person("Евдокия", "Семенова"),
@@ -60,19 +60,19 @@ marino_births_1891 = birth_records(
                        god_parent2=person("Евдокія", "Антипова", "Кузнецова")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(22, Gender.MALE, 1, 2,
+                 birth(22, Gender.MALE, 1, 2, reviewed=False,
                        child=person("Павел"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),
                        god_parent1=person("Николай", "Зотов", "Воробьев"),
                        god_parent2=person("Матрона", "Димитриева", "Мыльникова", status=MAIDEN)),
-                 birth(29, Gender.FEMALE, 1, 2,
+                 birth(29, Gender.FEMALE, 1, 2, reviewed=False,
                        child=person("Стефанида"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),
                        god_parent1=person("Николай", "Зотов", "Воробьев"),
                        god_parent2=person("Агафия", "Гаврилова", "Галушкина")),
-                 birth(36, Gender.FEMALE, 17, 18,
+                 birth(36, Gender.FEMALE, 17, 18, reviewed=False,
                        child=person("Екатерина"),
                        father=person("Семен", "Иванов", "Мыльников"),
                        mother=person("Наталия", "Васильева"),

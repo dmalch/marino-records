@@ -1,12 +1,12 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.542 (Сергиевская церковь с. Эммануиловка, 1904).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.542 (Сергиевская церковь с. Эммануиловка, 1904).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1904 = birth_records(
     "ГАРО", "627", "255", "542", "Эммануиловка", "Сергиевская", 1904,
     *birth_month(Month.JANUARY,
-                 birth(1, Gender.FEMALE, 7, 8,
+                 birth(1, Gender.FEMALE, 7, 8, reviewed=False,
                        child=person("Татьяна"),
                        father=person("Георгий", "Иоаннов", "Мыльников"),
                        mother=person("Татьяна", "Тимофеева"),
@@ -14,7 +14,7 @@ marino_births_1904 = birth_records(
                        god_parent2=person("Анна", "Иоаннова", last_name_orig="Иничкова", residence="Важная", comment="имя неразборчиво")),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(3, Gender.FEMALE, 1, 2,
+                 birth(3, Gender.FEMALE, 1, 2, reviewed=False,
                        child=person("Анна"),
                        father=person("Николай", "Георгиев", "Мыльников"),
                        mother=person("Стефанида", "Петрова"),
@@ -44,7 +44,7 @@ marino_births_1904 = birth_records(
                        god_parent2=person("Екатерина", "Михайлова", "Енишкина")),
                  ),
     *birth_month(Month.OCTOBER,
-                 birth(11, Gender.MALE, 15, 16,
+                 birth(11, Gender.MALE, 15, 16, reviewed=False,
                        child=person("Андрей"),
                        father=person("Даниил", "Димитриев", "Главачов"),
                        mother=person("Васса", "Ефимова", comment="начало имени неразборчиво"),
@@ -58,13 +58,13 @@ marino_births_1904 = birth_records(
                        god_parent2=person("Анастасія", "Егорова", "Калугина", status=MAIDEN)),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(18, Gender.MALE, 6, 6,
+                 birth(18, Gender.MALE, 6, 6, reviewed=False,
                        child=person("Павел"),
                        father=person("Иван", "Семенов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),
                        god_parent1=person("Василий", "Сергеев", "Швейкин"),
                        god_parent2=person("Анна", "Семенова", last_name_orig="Муравьева", residence="Завидная", status=MAIDEN, comment="начало фамилии неразборчиво")),
-                 birth(25, Gender.FEMALE, 27, 27,
+                 birth(25, Gender.FEMALE, 27, 27, reviewed=False,
                        child=person("Варвара"),
                        father=person("Алексей", "Акимов", "Коржавин"),
                        mother=person("Анна", "Егорова"),

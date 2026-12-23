@@ -2,12 +2,12 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# WWI (ПМВ) participant cards from gwar.mil.ru («Памяти героев Великой войны») —
-# Марьино/Эммануиловка natives (Шаморгская вол.), event year 1915.
-# Both records are Василий Иванович Мыльников (b~1889, «26 лет» in 1915) — two
-# separate documents for the same man (deliberate duplicates, reconciled onto his
-# canonical profile in the normal consolidation second pass).
-# Scans re-hosted under scans/ (Git LFS); source_url stays as the «Онлайн-просмотр» link.
+# ai: WWI (ПМВ) participant cards from gwar.mil.ru («Памяти героев Великой войны») —
+# ai: Марьино/Эммануиловка natives (Шаморгская вол.), event year 1915.
+# ai: Both records are Василий Иванович Мыльников (b~1889, «26 лет» in 1915) — two
+# ai: separate documents for the same man (deliberate duplicates, reconciled onto his
+# ai: canonical profile in the normal consolidation second pass).
+# ai: Scans re-hosted under scans/ (Git LFS); source_url stays as the «Онлайн-просмотр» link.
 marino_external_sources_1915 = external_source_records(
     "Марьино",
     wwi_record(
@@ -26,7 +26,7 @@ marino_external_sources_1915 = external_source_records(
         inventory="1",
         case="802",
         page="л. 123",
-        scan_file="scans/wwi_mylnikov_vasilij_1915_02.jpg",
+        scan_file="scans/wwi_mylnikov_vasilij_1915_02.jpg", reviewed=False,
     ),
     wwi_record(
         person("Василий", "Ивановъ", "Мыльниковъ", residence="Марьино", occupation="крестьянин"),
@@ -41,6 +41,6 @@ marino_external_sources_1915 = external_source_records(
         archive="РГВИА",
         fund="Картотека бюро учета потерь в Первой мировой войне (офицеров и солдат)",
         archive_location="Шкаф без номера, ящик 4315-М",
-        scan_file="scans/wwi_mylnikov_vasilij_1915_03.jpg",
+        scan_file="scans/wwi_mylnikov_vasilij_1915_03.jpg", reviewed=False,
     ),
 )

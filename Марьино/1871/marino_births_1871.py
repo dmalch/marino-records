@@ -2,12 +2,12 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MALE, PEASANT_SPOUSE, PEASANT_WIFE,
                                    PROPRIETOR_PEASANT_MALE, UNTER_OFFICER)
 
-# Source: ГАРО ф.627 оп.255 д.195 (Сергиевская церковь с. Эммануиловка, 1871).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album is phone photos of a screen; the godparents' column is cut off at the spine.
+# ai: Source: ГАРО ф.627 оп.255 д.195 (Сергиевская церковь с. Эммануиловка, 1871).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-07.
+# ai: The album is phone photos of a screen; the godparents' column is cut off at the spine.
 marino_births_1871 = birth_records(
     "ГАРО", "627", "255", "195", "Эммануиловка", "Сергиевская", 1871,
-    # Born 30 Dec 1870, christened 1 Jan 1871 — record #1 of the 1871 book.
+    # ai: Born 30 Dec 1870, christened 1 Jan 1871 — record #1 of the 1871 book.
     birth(1, Gender.FEMALE, 30, 1, b_month=Month.DECEMBER, k_month=Month.JANUARY,
           year=1870, k_year=1871,
           child=person("Анастасія"),

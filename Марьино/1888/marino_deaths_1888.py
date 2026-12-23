@@ -3,12 +3,12 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, DECREPITUDE, DIARRHEA, FEVER
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.350 (Сергиевская церковь с. Эммануиловка, 1888).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.350 (Сергиевская церковь с. Эммануиловка, 1888).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1888 = death_records(
     "ГАРО", "627", "255", "350", "Эммануиловка", "Сергиевская", 1888,
     *death_month(Month.MARCH,
-                 death(7, Gender.MALE, 1, 2,
+                 death(7, Gender.MALE, 1, 2, reviewed=False,
                        deceased=person("Пантелеймон", last_name_orig="Коржавин"), age=85,
                        cause_of_death=DECREPITUDE),
                  ),

@@ -1,16 +1,16 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, SOLDIER
 
-# Source: ГАРО ф.627 оп.255 д.388 (Сергиевская церковь с. Эммануиловка, 1892).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.388 (Сергиевская церковь с. Эммануиловка, 1892).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1892 = birth_records(
     "ГАРО", "627", "255", "388", "Эммануиловка", "Сергиевская", 1892,
     *birth_month(Month.JANUARY,
-                 birth(2, Gender.FEMALE, 20, 21,
+                 birth(2, Gender.FEMALE, 20, 21, reviewed=False,
                        child=person("Анна"),
                        father=person("Иван", "Петров", "Кукушкин", residence="Эммануиловка"),
-                       mother=person("Анастасия", "Иванова"), # в девичестве Мыльникова
+                       mother=person("Анастасия", "Иванова"), # ai: в девичестве Мыльникова
                        god_parent1=person("Егор", "Иванов", "Мыльников"),
                        god_parent2=person("Варвара", "Петрова", "Кукушкина", status=MAIDEN)),
                  ),
@@ -23,7 +23,7 @@ marino_births_1892 = birth_records(
                        god_parent2=person("Анастасія", "Захарова", "Воробьева")),
                  ),
     *birth_month(Month.MARCH,
-                 birth(14, Gender.MALE, 18, 22,
+                 birth(14, Gender.MALE, 18, 22, reviewed=False,
                        child=person("Василий"),
                        father=person("Сергей", "Яковлев", "Швейкин"),
                        mother=person("Татиана", "Григорьева"),
@@ -39,7 +39,7 @@ marino_births_1892 = birth_records(
                        god_parent2=person("Анна", "Климова", "Кузнецова", status=MAIDEN)),
                  ),
     *birth_month(Month.OCTOBER,
-                 birth(30, Gender.MALE, 26, 29,
+                 birth(30, Gender.MALE, 26, 29, reviewed=False,
                        child=person("Иван"),
                        father=person("Василий", "Иванов", "Мыльников"),
                        mother=person("Анастасия", "Данилова"),
@@ -53,19 +53,19 @@ marino_births_1892 = birth_records(
                        god_parent2=person("Варвара", "Васильева", "Кукушкина", status=MAIDEN)),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(24, Gender.FEMALE, 2, 3,
+                 birth(24, Gender.FEMALE, 2, 3, reviewed=False,
                        child=person("Матрона"),
                        father=person("Димитрий", "Акимов", "Каржавин"),
                        mother=person("Александра", "Михайлова"),
                        god_parent1=person("Михаил", "Макаров", "Камаров"),
                        god_parent2=person("Дария", "Акимова", "Каржавина", status=MAIDEN)),
-                 birth(26, Gender.FEMALE, 16, 17,
+                 birth(26, Gender.FEMALE, 16, 17, reviewed=False,
                        child=person("Екатерина"),
                        father=person("Василий", "Степанов", "Черкасов"),
-                       mother=person("Татиана", "Акимова"), # в девичестве Коржавина
+                       mother=person("Татиана", "Акимова"), # ai: в девичестве Коржавина
                        god_parent1=person("Димитрий", "Акимов", "Каржавин"),
                        god_parent2=person("Мария", "Макарова", "Камарова")),
-                 birth(27, Gender.FEMALE, 19, 21,
+                 birth(27, Gender.FEMALE, 19, 21, reviewed=False,
                        child=person("Екатерина"),
                        father=person("Иван", "Михайлов", "Свищев"),
                        mother=person("Ирина", "Николаева"),
@@ -83,7 +83,7 @@ marino_births_1892 = birth_records(
                        mother=person("Татіана", "Андреева"),
                        god_parent1=person("Касма", "Кириловъ", "Свищевъ", status=SOLDIER),
                        god_parent2=person("Евдокія", "Андреева", "Милютина")),
-                 birth(34, Gender.MALE, 29, 30, reviewed=False, # в книге два м.№34: этот (ноябрь) и Николай Калдашевъ из Мануилова (декабрь)
+                 birth(34, Gender.MALE, 29, 30, reviewed=False, # ai: в книге два м.№34: этот (ноябрь) и Николай Калдашевъ из Мануилова (декабрь)
                        child=person("Николай"),
                        father=person("Павелъ", "Зотовъ", "Воробьевъ"),
                        mother=person("Анастасія", "Захарова"),

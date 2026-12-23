@@ -2,9 +2,9 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW,
                                    PEASANT_WIFE, SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.359 (Сергиевская церковь с. Эммануиловка, 1889).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.359 (Сергиевская церковь с. Эммануиловка, 1889).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1889 = birth_records(
     "ГАРО", "627", "255", "359", "Эммануиловка", "Сергиевская", 1889,
     *birth_month(Month.JANUARY,
@@ -16,7 +16,7 @@ marino_births_1889 = birth_records(
                        god_parent2=person("Анастасія", "Захарова", "Воробьева")),
                  ),
     *birth_month(Month.MARCH,
-                 birth(8, Gender.MALE, 1, 2,
+                 birth(8, Gender.MALE, 1, 2, reviewed=False,
                        child=person("Василий"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),
@@ -47,7 +47,7 @@ marino_births_1889 = birth_records(
                        mother=person("Екатерина", "Петрова", "Кулешева", status=PEASANT_WIDOW),
                        god_parent1=person("Николай", "Ѳеофановъ", "Кашниковъ"),
                        god_parent2=person("Татіана", "Тимоѳеева", "Калугина", status=MAIDEN)),
-                 birth(14, Gender.FEMALE, 12, 13,
+                 birth(14, Gender.FEMALE, 12, 13, reviewed=False,
                        child=person("Александра"),
                        father=person("Василий", "Антипов", "Галушкин", status=SOLDIER),
                        mother=person("Наталия", "Иванова"),
@@ -69,7 +69,7 @@ marino_births_1889 = birth_records(
                        mother=person("Татіана", "Григорьева"),
                        god_parent1=person("Иванъ", "Григорьевъ", "Швейкинъ"),
                        god_parent2=person("Евдокія", "Семенова", "Телегина")),
-                 birth(31, Gender.MALE, 12, 13,
+                 birth(31, Gender.MALE, 12, 13, reviewed=False,
                        child=person("Абрам"),
                        father=person("Иван", "Михайлов", "Свищев"),
                        mother=person("Ирина", "Николаева"),
@@ -83,7 +83,7 @@ marino_births_1889 = birth_records(
                        mother=person("Стефанида", "Николаева", comment="так в книге; при венчании 14.02.1888 (ч. 2 №5) невеста — «Стефанида Тимоѳеева Колина», в апреле 1889 (ж.№11) восприемница «Стефанида Тимоѳеева Моисеева»"),
                        god_parent1=person("Гавріилъ", "Сергѣевъ", "Калугинъ"),
                        god_parent2=person("Анна", "Петрова", "Моисеева", status=MAIDEN)),
-                 birth(33, Gender.FEMALE, 23, 24,
+                 birth(33, Gender.FEMALE, 23, 24, reviewed=False,
                        child=person("Мелания"),
                        father=person("Степан", "Максимов", "Швейкин"),
                        mother=person("Христиния", "Васильева"),

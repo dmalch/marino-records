@@ -1,0 +1,367 @@
+# Unreviewed records already on Geni — the review ratchet (verso/core/ratchet.py).
+# A record with reviewed=False reaches Geni only while its fingerprint is here; a new
+# one, or one changed without a review, is held. Lines only shrink: a review in Verso
+# and `verso review-ratchet --prune` strike them; never add one by hand.
+# A record changed without a review stays on Geni only if its line is rebound
+# (`verso review-ratchet --rebind`): the same call, number, sex and leaf, line for line.
+# file	fingerprint	record
+1858/marino_census_1858.py	fef648b096608e61	household 1, л. 416об-417
+1858/marino_census_1858.py	866e023c939bd92f	household 2, л. 417об-418
+1858/marino_census_1858.py	d205ed97e2117268	household 3, л. 418об-419
+1858/marino_census_1858.py	5e54026db4d85965	household 4, л. 419об-420
+1858/marino_census_1858.py	37a804cd81ba8755	household 5, л. 419об-420
+1858/marino_census_1858.py	2d4953420d9848b2	household 6, л. 420об-421
+1858/marino_census_1858.py	1f9d40a1e5fa6408	household 7, л. 421об-422
+1858/marino_census_1858.py	d333f3416e5363f3	household 8, л. 421об-422
+1858/marino_census_1858.py	444c08f8efe8444f	household 9, л. 422об-423
+1858/marino_census_1858.py	717cb936c08f9826	household 10, л. 422об-423
+1858/marino_census_1858.py	87a711ebcad379a0	household 11, л. 423об-424
+1858/marino_census_1858.py	d68b8a01e82743ff	household 12, л. 423об-424
+1858/marino_census_1858.py	8ac56a5942220da3	household 13, л. 424об-425
+1858/marino_census_1858.py	f8c885f5a525a320	household 14, л. 424об-425
+1858/marino_census_1858.py	c10f0d304f78e289	household 15, л. 425об-426
+1858/marino_census_1858.py	6ba8ab7867def62d	household 16, л. 425об-426
+1858/marino_census_1858.py	a3a8603e7b50023a	household 17, л. 426об-427
+1858/marino_census_1858.py	214d504dd463ab75	household 18, л. 427об-428
+1858/marino_census_1858.py	77c2f9c042ed4ff2	household 19, л. 428об-429
+1858/marino_census_1858.py	b1e988bd5014005f	household 20, л. 428об-429
+1858/marino_census_1858.py	7ce5f943e31f8f13	household 21, л. 429об-430
+1858/marino_census_1858.py	2e9c666915e27d04	household 22, л. 429об-430
+1858/marino_census_1858.py	f6734efdbf9afa68	household 23, л. 430об-431
+1858/marino_census_1858.py	5534104fbb1ec1e0	household 24, л. 430об-431
+1858/marino_census_1858.py	e98fa76a7bab729f	household 25, л. 431об-432
+1858/marino_census_1858.py	237c95e73aa66024	household 26, л. 431об-432
+1858/marino_census_1858.py	7a02fb7043f66c1c	household 27, л. 433об-434
+1858/marino_census_1858.py	3ec5018c9c52b86f	household 28, л. 433об-434
+1858/marino_census_1858.py	5a4846dffd219eaa	household 29, л. 434об-435
+1858/marino_census_1858.py	fc2e15238c981b48	household 30, л. 435об-436
+1858/marino_census_1858.py	00466530f9ef0717	household 31, л. 435об-436
+1858/marino_census_1858.py	7e11625fc3e906c1	household 32, л. 435об-436
+1858/marino_census_1858.py	9c6a785071da19a3	household 33, л. 436об-437
+1858/marino_census_1858.py	bad90a194d163853	household 34, л. 436об-437
+1858/marino_census_1858.py	60457a0b975b619d	household 35, л. 436об-437
+1858/marino_census_1858.py	e11724a650f40d43	household 36, л. 436об-437
+1858/marino_census_1858.py	f1b16aa50782a8fc	household 37, л. 437об-438
+1858/marino_census_1858.py	1098139d78cfa629	household 38, л. 437об-438
+1858/marino_census_1858.py	bfb44be22222eda8	household 39, л. 437об-438
+1858/marino_census_1858.py	cdfa2e83b1324357	household 40, л. 437об-438
+1858/marino_census_1858.py	96835aa96cf66e90	household 41, л. 438об-439
+1858/marino_census_1858.py	a0c510eaed0798ad	household 42, л. 438об-439
+1858/marino_census_1858.py	0c1eff00be5c9021	household 43, л. 438об-439
+1858/marino_census_1858.py	0fc7e6658cb07f0e	household 44, л. 438об-439
+1858/marino_census_1858.py	c6b26660b4e778b3	household 45, л. 439об-440
+1858/marino_census_1858.py	79d379a083ef7552	household 46, л. 439об-440
+1858/marino_census_1858.py	8aa30ca2495e6457	household 47, л. 440об-441
+1858/marino_census_1858.py	50945496b23d2b96	household 48, л. 440об-441
+1858/marino_census_1858.py	10ed440215dff71f	household 49, л. 441об-442
+1858/marino_census_1858.py	daa49cf58c2314db	household 50, л. 441об-442
+1858/marino_census_1858.py	093cdf446774959f	household 51, л. 442об-443
+1858/marino_census_1858.py	d5a25a87d582d761	household 52, л. 443об-444
+1858/marino_census_1858.py	8d87d7c44ac129d3	household 53, л. 443об-444
+1858/marino_census_1858.py	80f240efa2ed8769	household 54, л. 444об-445
+1858/marino_census_1858.py	c409988f2537b70c	household 55, л. 444об-445
+1858/marino_census_1858.py	d6fb244f258fec53	household 56, л. 444об-445
+1858/marino_census_1858.py	15f23f9c3461329e	household 57, л. 445об-446
+1858/marino_census_1858.py	420dec12f60f2e81	household 58, л. 445об-446
+1858/marino_census_1858.py	8bccf7dae9297da7	household 59, л. 446об-447
+1858/marino_census_1858.py	95667330b508d5c6	household 60, л. 446об-447
+1858/marino_census_1858.py	7b21ca8ec14421c4	household 61, л. 447об-448
+1858/marino_census_1858.py	a4042fc2ead4800f	household 62, л. 447об-448
+1858/marino_census_1858.py	88ce42d0b476e16a	household 63, л. 448об-449
+1858/marino_census_1858.py	675db75bcb4f4c1c	household 64, л. 449об-450
+1858/marino_census_1858.py	8282b0d5b7faaffb	household 65, л. 449об-450
+1858/marino_census_1858.py	1fdf58a8cd4280f7	household 66, л. 450об-451
+1858/marino_census_1858.py	f46dc58ccffbbe41	household 67, л. 450об-451
+1858/marino_census_1858.py	71b17618bc6c1324	household 68, л. 450об-451
+1858/marino_census_1858.py	6c41c02ce3fd76e8	household 69, л. 451об-452
+1860/marino_births_1860.py	abd463bad94fe8cb	birth 9 м
+1860/marino_births_1860.py	72fa56faab17ec88	birth 19 м
+1860/marino_deaths_1860.py	466e6514641fd34e	death 16 ж
+1862/marino_births_1862.py	3811ddd50c728839	birth 1 ж
+1862/marino_births_1862.py	7da63aeac1468199	birth 6 м
+1862/marino_births_1862.py	d771242def0c56fc	birth 6ж ж
+1863/marino_births_1863.py	825464a8c91d3ba3	birth 5 ж
+1863/marino_births_1863.py	fbf599e02e4b8e35	birth 6 ж
+1864/marino_births_1864.py	c96f48a2c057d08e	birth 11 м
+1864/marino_births_1864.py	3058babccf674869	birth 26 ж
+1864/marino_deaths_1864.py	a4359d25bc2a3475	death 14 м
+1864/marino_marriages_1864.py	0e17bfa7ea894d04	marriage 7
+1865/marino_births_1865.py	fbcd2af95d8b4a9d	birth 9 ж
+1865/marino_births_1865.py	0b9345a406008341	birth 14 ж
+1865/marino_births_1865.py	595be1088d54734a	birth 18 м
+1865/marino_births_1865.py	9655a6cd998dcc1e	birth ж
+1865/marino_deaths_1865.py	cdb385bcd4243aa4	death 3 м
+1865/marino_marriages_1865.py	d61c921969b9da2c	marriage 2
+1874/marino_births_1874.py	3c866a3a01a5cb4b	birth 2 ж
+1874/marino_deaths_1874.py	63b538dfbfae4977	death 26 м
+1874/marino_marriages_1874.py	643c6da7c150175d	marriage 9
+1874/marino_marriages_1874.py	1827d6f256633cf9	marriage 10
+1875/marino_deaths_1875.py	4e9a0f0cc21bf4fe	death 4 ж
+1877/marino_births_1877.py	8bc6764fe0d2d121	birth 18 м
+1877/marino_deaths_1877.py	3bb0bd5d28e65156	death 15 ж
+1878/marino_births_1878.py	4495836f85a3023c	birth 7 м
+1878/marino_births_1878.py	11aa35250a145f25	birth 10 м
+1878/marino_births_1878.py	a80ed62c2b42541b	birth 27 ж
+1878/marino_deaths_1878.py	ce39ec843c5267fa	death 4 ж
+1878/marino_marriages_1878.py	031bcc20abcf3bbb	marriage 12
+1878/marino_marriages_1878.py	1175f785dbfc0885	marriage 15
+1879/marino_births_1879.py	13af0cc48a464b2f	birth 2 ж
+1879/marino_marriages_1879.py	06db7eebcc7ad772	marriage 9
+1880/marino_births_1880.py	1ef77caee90862a3	birth 5 м
+1880/marino_births_1880.py	19262923e1fd5565	birth 14 м
+1880/marino_births_1880.py	4047aa335b9bbf82	birth 16 ж
+1880/marino_births_1880.py	91dc2c0fe76dc984	birth 24 ж
+1880/marino_births_1880.py	3b2334ece1ed299a	birth 25 ж
+1881/marino_marriages_1881.py	6a3f5659cf21db7c	marriage 6
+1882/marino_births_1882.py	e67a5bb1bb33af89	birth 1 м
+1882/marino_births_1882.py	b5255bddf3ad04de	birth 3 ж
+1882/marino_births_1882.py	f5fbead8a923b46d	birth 12 ж
+1882/marino_births_1882.py	9cd8868450993e7a	birth 16 ж
+1882/marino_deaths_1882.py	cb3874f23c663772	death 14 ж
+1882/marino_marriages_1882.py	ab3b99e6e220e133	marriage 4
+1882/marino_marriages_1882.py	bde081559b2b15be	marriage 10
+1882/marino_marriages_1882.py	5a8ec9f8a416d34c	marriage 13
+1883/marino_births_1883.py	ab0c2a64d87eba8b	birth 17 ж
+1884/marino_births_1884.py	b60e037f97626d54	birth 18 м
+1884/marino_births_1884.py	b2d05516ff03a334	birth 24 ж
+1884/marino_deaths_1884.py	a56ae78ed4899571	death 8 ж
+1884/marino_marriages_1884.py	7e759ec002c2368a	marriage 6
+1884/marino_marriages_1884.py	132b2c3b499bc929	marriage 10
+1886/marino_births_1886.py	820243599de1ef46	birth 17 ж
+1886/marino_births_1886.py	e235aed3e01adee3	birth 24 м
+1886/marino_deaths_1886.py	edd442a37be1d595	death 10 м
+1886/marino_marriages_1886.py	c76fa690af0c2920	marriage 5
+1886/marino_marriages_1886.py	376291464db632b1	marriage 9
+1887/marino_births_1887.py	9122f5a7cdc879a2	birth 2 ж
+1887/marino_births_1887.py	9dd93f2f2e4aa912	birth 33 м
+1887/marino_deaths_1887.py	ed1580d919ab1f36	death 2 ж
+1887/marino_marriages_1887.py	e11efc7870a5e246	marriage 8
+1888/marino_births_1888.py	0dfcaa6957ea250a	birth 5 м
+1888/marino_births_1888.py	c4d705a75b8ab728	birth 15 ж
+1888/marino_deaths_1888.py	bba695c2eff06bf3	death 7 м
+1889/marino_births_1889.py	3f5737e8b33ddc1d	birth 8 м
+1889/marino_births_1889.py	32804204dc5729b1	birth 14 ж
+1889/marino_births_1889.py	20ecf796bbfaceca	birth 31 м
+1889/marino_births_1889.py	42306afd115bc40c	birth 33 ж
+1889/marino_marriages_1889.py	5d39e0ef3bc3491d	marriage 4
+1890/marino_births_1890.py	7f604fc4e5da33e9	birth 10 м
+1890/marino_births_1890.py	9778754f6a363148	birth 26 м
+1890/marino_deaths_1890.py	a0a59b714532a940	death 8 м
+1890/marino_marriages_1890.py	6331322adc38132e	marriage 5
+1891/marino_births_1891.py	306f38b3b8a50c62	birth 18 м
+1891/marino_births_1891.py	678b6fd10cd7d547	birth 22 м
+1891/marino_births_1891.py	1027653c11b13a25	birth 29 ж
+1891/marino_births_1891.py	e11f4a88ef08019c	birth 36 ж
+1891/marino_deaths_1891.py	734685d87d026fc1	death 19 ж
+1891/marino_marriages_1891.py	f2f60e67672b7f46	marriage 4
+1892/marino_births_1892.py	4871ddd9f7286a97	birth 2 ж
+1892/marino_births_1892.py	b92ce3727e266c93	birth 14 м
+1892/marino_births_1892.py	f003266969f03d17	birth 30 м
+1892/marino_births_1892.py	b50e298f082b0508	birth 24 ж
+1892/marino_births_1892.py	b2735c9a50a0303b	birth 26 ж
+1892/marino_births_1892.py	8c8a069f9123d70d	birth 27 ж
+1892/marino_deaths_1892.py	7d091d07cb3860e9	death 11 м
+1892/marino_deaths_1892.py	278a0f3ade3a57df	death 23 ж
+1892/marino_marriages_1892.py	e026b98270a9a89e	marriage 7
+1893/marino_births_1893.py	39b08501f3479640	birth 11 ж
+1893/marino_births_1893.py	2e9c459266766210	birth 31 ж
+1893/marino_deaths_1893.py	b89f32b4b2bb50e7	death 5 м
+1893/marino_deaths_1893.py	98e0fa3ff9708b2c	death 18 м
+1893/marino_marriages_1893.py	9e3a9d7e7b7b784b	marriage 4
+1894/marino_births_1894.py	874cd40500eb3ddb	birth 6 м
+1894/marino_births_1894.py	c191b5f2bf30b422	birth 7 м
+1894/marino_births_1894.py	92eaeb686e4d4016	birth 12 ж
+1894/marino_births_1894.py	a0341ab779d13c90	birth 14 ж
+1894/marino_births_1894.py	2ee783c86f3af1de	birth 27 м
+1894/marino_births_1894.py	edbeded31f01a388	birth 29 м
+1894/marino_deaths_1894.py	7b1ea03821db4775	death 21 м
+1894/marino_marriages_1894.py	d326edcee647ea5a	marriage 8
+1894/marino_marriages_1894.py	59d1093e2e1095c5	marriage 15
+1895/marino_births_1895.py	9165ede10dc0b28b	birth 24 ж
+1895/marino_births_1895.py	44848bb1260c850a	birth 15 м
+1895/marino_deaths_1895.py	496ce78aa8756b64	death 9 м
+1896/marino_births_1896.py	baaf262db7886717	birth 2 ж
+1896/marino_births_1896.py	b637819e5f5a51eb	birth 6 ж
+1896/marino_births_1896.py	4068167528b24376	birth 10 ж
+1896/marino_births_1896.py	c5be19596ec1e3ca	birth 26 м
+1896/marino_marriages_1896.py	a88881de21ae3742	marriage 4
+1896/marino_marriages_1896.py	9f6f94fdbe838921	marriage 5
+1896/marino_marriages_1896.py	207c39abe19555f3	marriage 7
+1897/marino_births_1897.py	e3e732bdf34de380	birth 9 м
+1897/marino_births_1897.py	3be7309734a25e78	birth 11 м
+1897/marino_births_1897.py	ab8679788b92cf39	birth 12 м
+1897/marino_births_1897.py	ed146f2c885174b7	birth 12 ж
+1897/marino_births_1897.py	2dd8577c86399369	birth 21 м
+1897/marino_births_1897.py	b81af483205d59d9	birth 25 м
+1897/marino_births_1897.py	3ba54b5614a6a774	birth 28 м
+1897/marino_deaths_1897.py	97281361382798e2	death 17 м
+1897/marino_marriages_1897.py	959b2f4de45bc26b	marriage 7
+1897/marino_marriages_1897.py	527c439b0832df45	marriage 17
+1898/marino_births_1898.py	aa6a512afab8889d	birth 4 м
+1898/marino_births_1898.py	ab25c208758b1753	birth 9 м
+1898/marino_births_1898.py	7b51ab9171d41eea	birth 14 ж
+1898/marino_births_1898.py	3202a7de12bc9a7f	birth 31 м
+1898/marino_deaths_1898.py	62bf12c648a85344	death 5 ж
+1898/marino_deaths_1898.py	b84b8060ad9c061e	death 19 м
+1899/marino_births_1899.py	02641a434fa0a8ef	birth 2 м
+1899/marino_births_1899.py	540b33381f50a398	birth 12 м
+1899/marino_births_1899.py	3c5b397155fe27c7	birth 24 ж
+1899/marino_births_1899.py	10d277e21734d21b	birth 29 ж
+1899/marino_births_1899.py	af284e2bba1c1d9d	birth 35 м
+1899/marino_births_1899.py	80d49acfa7ad9add	birth 38 ж
+1899/marino_births_1899.py	0a830042f39976de	birth 43 ж
+1899/marino_marriages_1899.py	2b52472f3dd50c8a	marriage 4
+1900/marino_births_1900.py	800ba95e8a1b6800	birth 5 ж
+1900/marino_births_1900.py	7ee7f90e406908b3	birth 40 м
+1900/marino_births_1900.py	30f271c2e9ac0565	birth 45 м
+1900/marino_births_1900.py	5c4261ef05323c7a	birth 31 ж
+1900/marino_births_1900.py	1a3ef6213a3334d3	birth 49 м
+1900/marino_births_1900.py	f778fa10743106c1	birth 50 м
+1900/marino_marriages_1900.py	0702480eb56f7a7a	marriage 2
+1900/marino_marriages_1900.py	cc6c8c7e1adfb7c7	marriage 8
+1901/marino_births_1901.py	76ec53a8a55e3de1	birth 9 м
+1901/marino_births_1901.py	898b4e982e76536a	birth 15 м
+1901/marino_births_1901.py	a4a9e4e40642b86c	birth 29 ж
+1901/marino_deaths_1901.py	3a43b0a9cb80c729	death 8 ж
+1901/marino_deaths_1901.py	89a30876d3fa5c64	death 6 м
+1901/marino_marriages_1901.py	f1c2cf25de0c0d54	marriage 4
+1902/marino_births_1902.py	83b7933eb101c4cb	birth 1 м
+1902/marino_births_1902.py	92160e44b8d49bf4	birth 3 м
+1902/marino_births_1902.py	b70456458dfd02f9	birth 6 м
+1902/marino_births_1902.py	5a1966fdb314a725	birth 20 м
+1902/marino_deaths_1902.py	64f5f58d3f2e2c72	death 6 ж
+1903/marino_births_1903.py	1f9212ce2b07bd29	birth 6 м
+1903/marino_births_1903.py	fa8ac2e212375933	birth 20 ж
+1903/marino_deaths_1903.py	dc146d20a6b09230	death 3 м
+1904/marino_births_1904.py	b33f7ab90125cfff	birth 1 ж
+1904/marino_births_1904.py	f22cd29f8453278a	birth 3 ж
+1904/marino_births_1904.py	6bf4343e5cdff1ac	birth 11 м
+1904/marino_births_1904.py	9a5829e51845604e	birth 18 м
+1904/marino_births_1904.py	3bbd675d2f08061c	birth 25 ж
+1905/marino_births_1905.py	e912806f816e1c8f	birth 6 ж
+1906/marino_births_1906.py	704dfa7a1d4cfb60	birth 7 м
+1906/marino_births_1906.py	1147d694b99d379a	birth 16 м
+1906/marino_births_1906.py	0b1db06b6575ba5c	birth 23 м
+1906/marino_marriages_1906.py	bc1bde9885476d56	marriage 5
+1907/marino_births_1907.py	42873f7dc8db518f	birth 6 м
+1907/marino_births_1907.py	00b867b59fd4b255	birth 14 м
+1907/marino_births_1907.py	f852232662275c54	birth 20 ж
+1907/marino_births_1907.py	913b0f22d0175a14	birth 20 м
+1907/marino_deaths_1907.py	3e851bd1956b15da	death 7 м
+1907/marino_marriages_1907.py	35908a26b5729667	marriage 6
+1907/marino_marriages_1907.py	add147e1d0824530	marriage 9
+1908/marino_births_1908.py	1a564297f2f858ed	birth 2 м
+1908/marino_births_1908.py	cc620fb515d49db9	birth 13 ж
+1908/marino_births_1908.py	0f1567d828db79e2	birth 14 ж
+1908/marino_births_1908.py	1c2375642164a59a	birth 17 ж
+1908/marino_births_1908.py	1f8dcd7f090caa84	birth 15 м
+1908/marino_births_1908.py	471d0c3df5602a9d	birth 28 м
+1908/marino_deaths_1908.py	c983af6ac7c1d397	death 6 ж
+1908/marino_marriages_1908.py	f2f8325aa89f358c	marriage 11
+1909/marino_births_1909.py	7886dd405d9302ab	birth 21 ж
+1909/marino_births_1909.py	ed949bfd165ba42b	birth 24 м
+1909/marino_births_1909.py	2288926b70551bc6	birth 29 ж
+1909/marino_deaths_1909.py	e4dd03b70c734711	death 12 м
+1909/marino_marriages_1909.py	6df7d8b11981804b	marriage 3
+1910/marino_births_1910.py	c5306d4a9ff20df1	birth 1 ж
+1910/marino_births_1910.py	41ab6279ea74d730	birth 7 м
+1910/marino_births_1910.py	f5d0994d3630472a	birth 25 м
+1910/marino_deaths_1910.py	bf6b4a2362d924bf	death 6 м
+1910/marino_deaths_1910.py	d2b863ababddc265	death 15 ж
+1910/marino_deaths_1910.py	38414d6640aa6417	death 19 ж
+1910/marino_marriages_1910.py	e0b1413856c866e1	marriage 7
+1911/marino_births_1911.py	a6bbacd4283b7a78	birth 1 м
+1911/marino_births_1911.py	0c40d380b9d83fc1	birth 7 ж
+1911/marino_births_1911.py	5e17343141a1f5ae	birth 8 ж
+1911/marino_deaths_1911.py	2d0e1d61076b9bfc	death 1 ж
+1911/marino_marriages_1911.py	0ec7308dccc33a8b	marriage 1
+1911/marino_marriages_1911.py	4b0e1eac6348801c	marriage 8
+1912/marino_births_1912.py	d5ab85ce2c506226	birth 14 ж
+1912/marino_births_1912.py	f2d5a3ac4d47eb7e	birth 24 м
+1912/marino_births_1912.py	1e0eb01a3c9dcdb3	birth 29 м
+1912/marino_births_1912.py	5b7e0bf70488aeca	birth 31 м
+1912/marino_deaths_1912.py	6b886bb26dddbe90	death 3 м
+1912/marino_marriages_1912.py	e8164e7028023c9f	marriage 13
+1913/marino_births_1913.py	c477c4b7bd9bcef6	birth 5 ж
+1913/marino_births_1913.py	9505c8c556cf71fa	birth 18 ж
+1913/marino_births_1913.py	87c10dd80b705021	birth 20 м
+1913/marino_marriages_1913.py	191a7f3971a32822	marriage 1
+1914/marino_births_1914.py	33e3e48ddbf2289f	birth 4 м
+1914/marino_births_1914.py	d5add0270098b798	birth 21 ж
+1914/marino_births_1914.py	adff161872fc9519	birth 23 ж
+1914/marino_births_1914.py	d66191d082128120	birth 28 ж
+1914/marino_deaths_1914.py	8ee778909d53b10f	death 4 м
+1914/marino_marriages_1914.py	0007fa4633bcf193	marriage 2
+1914/marino_marriages_1914.py	676d7e719cbe28ee	marriage 3
+1914/marino_marriages_1914.py	0fb8e0094b4d624f	marriage 6
+1915/marino_births_1915.py	efdf950d12361d7b	birth 5 м
+1915/marino_births_1915.py	bf8517fcc5d3b531	birth 6 м
+1915/marino_deaths_1915.py	3f3ee9b5f39bd42b	death 4 ж
+1915/marino_marriages_1915.py	02dfdd034aa5abf1	marriage 2
+1915/marino_marriages_1915.py	2d335af133e129b1	marriage 3
+1916/marino_births_1916.py	632d65cb106f3b8e	birth 1 м
+1914/marino_external_sources_1914.py	f3d46914f28fe8ef	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie10467978/
+1914/marino_external_sources_1914.py	70a84cafd4bc05e7	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital2115711/
+1915/marino_external_sources_1915.py	75c6727b012fd99e	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie15163516/, л. л. 123
+1915/marino_external_sources_1915.py	a8e2cae8e03fd8bb	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital21331364/
+1916/marino_external_sources_1916.py	14d8e927496f52af	wwi_record https://gwar.mil.ru/heroes/chelovek_donesenie12353582/
+1917/marino_external_sources_1917.py	e9b776e02cca9eda	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital22325086/
+1917/marino_external_sources_1917.py	4d8856892ef556a1	wwi_record https://gwar.mil.ru/heroes/chelovek_gospital600503/
+1917/marino_name_lists_1917.py	1f47b0fd1003bced	listed_person 197
+1917/marino_name_lists_1917.py	34ad2167a2bd4f1b	listed_person 198
+1917/marino_name_lists_1917.py	872ab4cfba428d05	listed_person 199
+1917/marino_name_lists_1917.py	8e88409a728b960f	listed_person 200
+1917/marino_name_lists_1917.py	7919b523db2a8100	listed_person 201
+1917/marino_name_lists_1917.py	d6c41bd928fc62ae	listed_person 202
+1917/marino_name_lists_1917.py	642cea5c963da9a1	listed_person 373
+1917/marino_name_lists_1917.py	0a2ddb816f0846fb	listed_person 374
+1917/marino_name_lists_1917.py	57f0c6beb52a00dc	listed_person 375
+1917/marino_name_lists_1917.py	229755126147475c	listed_person 376
+1917/marino_name_lists_1917.py	a1f3ea69e05c2cb0	listed_person 377
+1917/marino_name_lists_1917.py	3aae417658460236	listed_person 378
+1917/marino_name_lists_1917.py	edea2f8664327add	listed_person 379
+1917/marino_name_lists_1917.py	bf8084eed1c3bfa5	listed_person 380
+1917/marino_name_lists_1917.py	24f290c8744e78f2	listed_person 381
+1917/marino_name_lists_1917.py	6c7f9aefd1f34a94	listed_person 382
+1917/marino_name_lists_1917.py	9c04c9b4c4088623	listed_person 383
+1917/marino_name_lists_1917.py	cccb8cb09b2fa3e7	listed_person 400
+1917/marino_name_lists_1917.py	7baed788d9088fb6	listed_person 401
+1917/marino_name_lists_1917.py	740a954609a31200	listed_person 402
+1917/marino_name_lists_1917.py	718843bc7cac1f9d	listed_person 403
+1932/marino_external_sources_1932.py	2db10dfe23d7470f	wwii_record https://pamyat-naroda.ru/heroes/kld-card_uchet_officer13824728
+1941/marino_external_sources_1941.py	8d3a01707e4bf631	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1941/marino_external_sources_1941.py	622fdfe8ba8c7ac8	wwii_record https://pamyat-naroda.ru/heroes/person-hero98989338
+1941/marino_external_sources_1941.py	c67dca6412cb24b4	wwii_record https://pamyat-naroda.ru/heroes/person-hero101122104
+1941/marino_external_sources_1941.py	bb70b66c76c689cd	wwii_record https://pamyat-naroda.ru/heroes/person-hero101122104
+1942/marino_external_sources_1942.py	46e21ee667dc6168	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040724
+1942/marino_external_sources_1942.py	12dc8b529a13a22d	wwii_record https://pamyat-naroda.ru/heroes/person-hero123331846
+1942/marino_external_sources_1942.py	980146ce93725398	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1942/marino_external_sources_1942.py	cf8948f0bab1ad14	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040724
+1942/marino_external_sources_1942.py	ba9cd6f9f122c33c	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040724
+1942/marino_external_sources_1942.py	44658ed1d8646e2f	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1942/marino_external_sources_1942.py	32eae61e8b57a632	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1942/marino_external_sources_1942.py	8cf93704b937a9a2	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040676
+1942/marino_external_sources_1942.py	e404bb1ad9a67a5e	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992178347
+1942/marino_external_sources_1942.py	3552da863c3aa750	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992178347
+1942/marino_external_sources_1942.py	6093fe6944fd3af4	wwii_record https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp2005750392
+1943/marino_external_sources_1943.py	8032682c2a0a0fdd	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040550
+1943/marino_external_sources_1943.py	baa541bf67fe71e1	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040550
+1943/marino_external_sources_1943.py	81156cef5e4bc31d	wwii_record https://pamyat-naroda.ru/heroes/person-hero104040550
+1943/marino_external_sources_1943.py	33f1767825e52819	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1943/marino_external_sources_1943.py	8c4fe6b79be9b114	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1943/marino_external_sources_1943.py	04dbababd40b2b76	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1943/marino_external_sources_1943.py	57574fc869705aa8	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1943/marino_external_sources_1943.py	650f8c10018ef330	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1943/marino_external_sources_1943.py	9c1d93c4982407bd	wwii_record https://pamyat-naroda.ru/heroes/person-hero103187820
+1944/marino_external_sources_1944.py	c9da06f847f0b8dc	wwii_record https://pamyat-naroda.ru/heroes/person-hero123010192
+1944/marino_external_sources_1944.py	759414e3cab0615f	wwii_record https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987
+1945/marino_external_sources_1945.py	f3a982073528f4aa	wwii_record https://pamyat-naroda.ru/heroes/person-hero98989270
+1945/marino_external_sources_1945.py	85cc9d85c745ddfa	wwii_record https://pamyat-naroda.ru/heroes/person-hero20142707
+1945/marino_external_sources_1945.py	b759dc1af5cf950c	wwii_record https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987
+1945/marino_external_sources_1945.py	d64012115de72e3a	wwii_record https://pamyat-naroda.ru/heroes/person-hero20142707
+1945/marino_external_sources_1945.py	dd896203d149ca21	wwii_record https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987
+1945/marino_external_sources_1945.py	08c492e5fab0e8e0	wwii_record https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987
+1985/marino_external_sources_1985.py	e0f2c3a8894b38bf	wwii_record https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1512646746
+1985/marino_external_sources_1985.py	dabfd1a432305569	wwii_record https://pamyat-naroda.ru/heroes/person-hero101122351
+1985/marino_external_sources_1985.py	58cbc04a82f5c9ae	wwii_record https://pamyat-naroda.ru/heroes/person-hero101122291
+1986/marino_external_sources_1986.py	5768f3bf4f4655f4	wwii_record https://pamyat-naroda.ru/heroes/person-hero99964365

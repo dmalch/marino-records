@@ -1,8 +1,8 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1941 г. (призыв / выбытие / пленение).
-# Марьино/Эммануиловка natives (Шацкий/Конобеевский р-ны Рязанской обл.).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1941 г. (призыв / выбытие / пленение).
+# ai: Марьино/Эммануиловка natives (Шацкий/Конобеевский р-ны Рязанской обл.).
 
 marino_external_sources_1941 = external_source_records(
     "Марьино",
@@ -24,7 +24,7 @@ marino_external_sources_1941 = external_source_records(
         comment=(
             "Откуда прибыл: 15 батальон выздоравливающих. "
             "Жена: Мыльникова Т. И. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Георгий", "Георгиевич", "Мыльников", residence="Марьино", occupation="вет. фельдшер"),
@@ -53,7 +53,7 @@ marino_external_sources_1941 = external_source_records(
             "19.08.1944 — 17.04.1945 раб. ком аккумуляторная фабрика г. Цвикау. "
             "Отец: Мыльников Георгий Иванович. "
             "Мать: Мыльникова Татьяна Тимофеевна. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Василий", "Алексеевич", "Коржавин", residence="Марьино"),
@@ -73,7 +73,7 @@ marino_external_sources_1941 = external_source_records(
         case="152",
         comment=(
             "Жена: Коржавина Екатерина Алексеевна. "
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Василий", "Алексеевич", "Коржавин", residence="Марьино"),
@@ -94,10 +94,10 @@ marino_external_sources_1941 = external_source_records(
         case="597",
         comment=(
             "Жена: Коржавина Екатерина Алексеевна. "
-        ),
+        ), reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Яков", "Николаевич", "Калугин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/isp-chelovek_spisok14776101/",

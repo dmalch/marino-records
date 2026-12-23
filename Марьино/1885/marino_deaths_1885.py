@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, HEADACHE, SCARLATINA
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.315 (Сергиевская церковь с. Эммануиловка, 1885).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Part 3 was photographed on the verso pages only; a cause cut by the frame edge is
-# given as far as it is visible.
+# ai: Source: ГАРО ф.627 оп.255 д.315 (Сергиевская церковь с. Эммануиловка, 1885).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Part 3 was photographed on the verso pages only; a cause cut by the frame edge is
+# ai: given as far as it is visible.
 marino_deaths_1885 = death_records(
     "ГАРО", "627", "255", "315", "Эммануиловка", "Сергиевская", 1885,
     *death_month(Month.FEBRUARY,

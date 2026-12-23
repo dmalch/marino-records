@@ -4,8 +4,8 @@ from verso.ru.dsl.causes_of_death import COLIC, CONSUMPTION, FEVER, HERNIA
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_WIFE, SOLDIER_WIFE,
                                    TEMP_OBLIGED_PEASANT_MALE)
 
-# Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-02.
 marino_deaths_1864 = death_records(
     "ГАРО", "627", "255", "677", "Эммануиловка", "Сергиевская", 1864,
     *death_month(Month.JANUARY,
@@ -21,7 +21,7 @@ marino_deaths_1864 = death_records(
                        cause_of_death=HERNIA),
                  ),
     *death_month(Month.JULY,
-                 death(14, Gender.MALE, 17, 19,
+                 death(14, Gender.MALE, 17, 19, reviewed=False,
                        deceased=person("Василий"), age="4 мес",
                        relatives=[relative(person("Иван", last_name_orig="Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),

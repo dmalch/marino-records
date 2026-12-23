@@ -1,7 +1,7 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1943 г. (ранения, безвозвратные потери, пересыльные пункты).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1943 г. (ранения, безвозвратные потери, пересыльные пункты).
 
 marino_external_sources_1943 = external_source_records(
     "Марьино",
@@ -25,7 +25,7 @@ marino_external_sources_1943 = external_source_records(
             "Воевал в составе 106 стрелковой бригаде, 228 стрелковой дивизии в городах :Тула, Орел, Воронеж, Россошь. "
             "Место захоронения: Украинская ССР, Ворошиловградская обл., Меловский р-н, д. Ново-Никольское, с/з "
             "Жена: Мыльникова Екатерина Павловна."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Григорий", "Васильевич", "Мыльников", residence="Марьино"),
@@ -45,7 +45,7 @@ marino_external_sources_1943 = external_source_records(
             "Копия №2 того же донесения о безвозвратных потерях в другом деле. "
             "Должность: помощник командира взвода. Место захоронения: Украинская ССР, "
             "Ворошиловградская обл., Меловский р-н, д. Ново-Никольское, с/з Копани."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Григорий", "Васильевич", "Мыльников", residence="Марьино"),
@@ -65,7 +65,7 @@ marino_external_sources_1943 = external_source_records(
             "Копия №3 того же донесения о безвозвратных потерях в другом деле. "
             "Должность: помощник командира взвода. Место захоронения: Украинская ССР, "
             "Ворошиловградская обл., Меловский р-н, д. Ново-Никольское, с/з Копани."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -80,7 +80,7 @@ marino_external_sources_1943 = external_source_records(
         archive="ЦАМО",
         fund="8519",
         inventory="34919с",
-        case="7",
+        case="7", reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -94,7 +94,7 @@ marino_external_sources_1943 = external_source_records(
         date=EventDate(1943, Month.FEBRUARY, 5),
         archive="Филиал ЦАМО (военно-медицинских документов)",
         fund="Ленинградская картотека. 1943-1945 гг",
-        archive_location="Мурзаахметов А - Мячков З, 289-41",
+        archive_location="Мурзаахметов А - Мячков З, 289-41", reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -110,7 +110,7 @@ marino_external_sources_1943 = external_source_records(
         comment=(
             "Госпиталь по карте: госпиталь для легкораненых 2583. Карточка без даты рождения/места "
             "рождения/призыва."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -133,7 +133,7 @@ marino_external_sources_1943 = external_source_records(
             "Откуда прибыл: 9 отдельный батальон выздоравливающих. "
             "Номер команды: 4/570. "
             "Образование: 3 класса."
-        ),
+        ), reviewed=False,
     ),
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
@@ -148,7 +148,7 @@ marino_external_sources_1943 = external_source_records(
         archive="ЦАМО",
         fund="6288",
         inventory="113944с",
-        case="4",
+        case="4", reviewed=False,
     ),
     wwii_record(
         person("Михаил", "Алексеевич", "Коржавин", residence="Марьино"),
@@ -169,10 +169,10 @@ marino_external_sources_1943 = external_source_records(
             "Место захоронения: Ленинградская обл., Валдайский р-н, Русско-Новиковский с/с, с. Русские Новики, "
             "братское кладбище, захоронение №89587024. "
             "Жена: Коржавина Д. П."
-        ),
+        ), reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Александр", "Федорович", "Моисеев", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/memorial-chelovek_donesenie1164576666/",

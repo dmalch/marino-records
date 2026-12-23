@@ -2,8 +2,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.578 (Сергиевская церковь с. Эммануиловка, 1907).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.578 (Сергиевская церковь с. Эммануиловка, 1907).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_marriages_1907 = marriage_records(
     "ГАРО", "627", "255", "578", "Эммануиловка", "Сергиевская", 1907,
     *marriage_month(Month.FEBRUARY,
@@ -14,7 +14,7 @@ marino_marriages_1907 = marriage_records(
                              witness2=person("Антонъ", "Егоровъ", "Зрюевъ"),
                              witness3=person("Петръ", "Егоровъ", "Калугинъ", side=Side.BRIDE, comment="деревня не названа"),
                              witness4=person("Иванъ", "Григорьевъ", "Воронкинъ", side=Side.BRIDE, comment="деревня не названа")),
-                    marriage(6, 23,
+                    marriage(6, 23, reviewed=False,
                              groom=person("Василий", "Иванов", "Мыльников"), groom_age="17 лет 11½ мес", groom_marriage_num=1,
                              bride=person("Евдокия", "Григорьева", "Стрышкова", residence="Алеменево"), bride_age=17, bride_marriage_num=1,
                              witness1=person("Феодор", last_name_orig="Моисеев"),
@@ -23,7 +23,7 @@ marino_marriages_1907 = marriage_records(
                              witness4=person("Феодор", "Павлов", "Марышов")),
                     ),
     *marriage_month(Month.APRIL,
-                    marriage(9, 29,
+                    marriage(9, 29, reviewed=False,
                              groom=person("Степан", "Григорьев", "Головачев"), groom_age=19, groom_marriage_num=1,
                              bride=person("Анна", "Тимофеева", "Ермачкова", residence="Новоселки"), bride_age=16, bride_marriage_num=1,
                              witness1=person("Николай", "Егоров", "Мыльников"),

@@ -2,11 +2,11 @@ from verso.ru.dsl import (EventDate, Month, WwiDocumentType, external_source_rec
                           wwi_record)
 from verso.ru.dsl.marital_status import MARRIED
 
-# WWI (ПМВ) participant card from gwar.mil.ru («Памяти героев Великой войны») —
-# Воронин Михаил Григорьев, д. Важная (Шаморгская вол.), event year 1916. Брат
-# документированной григорьевичевой сибшип Ворониных (Василий/Николай/Иван
-# Григорьевичи, МК 1897–1914). Scan re-hosted under scans/ (Git LFS); source_url —
-# «Онлайн-просмотр» (ESC001). Профиль — намеренный дубль для сверки при консолидации.
+# ai: WWI (ПМВ) participant card from gwar.mil.ru («Памяти героев Великой войны») —
+# ai: Воронин Михаил Григорьев, д. Важная (Шаморгская вол.), event year 1916. Брат
+# ai: документированной григорьевичевой сибшип Ворониных (Василий/Николай/Иван
+# ai: Григорьевичи, МК 1897–1914). Scan re-hosted under scans/ (Git LFS); source_url —
+# ai: «Онлайн-просмотр» (ESC001). Профиль — намеренный дубль для сверки при консолидации.
 marino_external_sources_1916 = external_source_records(
     "Марьино",
     wwi_record(
@@ -23,6 +23,6 @@ marino_external_sources_1916 = external_source_records(
         fund="16196 (Особое делопроизводство по сбору и регистрации сведений о выбывших)",
         inventory="1",
         case="499",
-        scan_file="scans/wwi_voronin_mihail.jpg",
+        scan_file="scans/wwi_voronin_mihail.jpg", reviewed=False,
     ),
 )

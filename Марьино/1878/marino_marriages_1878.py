@@ -3,8 +3,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Relationship, Side, marriage, m
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE,
                                    RETIRED_SOLDIER, SOLDIER, SOLDIER_WIDOW)
 
-# Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
 marino_marriages_1878 = marriage_records(
     "ГАРО", "627", "255", "244", "Эммануиловка", "Сергиевская", 1878,
     *marriage_month(Month.JANUARY,
@@ -17,7 +17,7 @@ marino_marriages_1878 = marriage_records(
                              witness4=person("Иванъ", "Васильевъ", "Головачевъ", status=SOLDIER, side=Side.BRIDE)),
                     ),
     *marriage_month(Month.APRIL,
-                    marriage(12, 23,
+                    marriage(12, 23, reviewed=False,
                              groom=person("Димитрий", "Акимов", "Коржевенков"), groom_age=18,
                              groom_marriage_num=1,
                              bride=person("Александра", "Михайлова", "Козеева", residence="Завидная"), bride_age=17,
@@ -26,7 +26,7 @@ marino_marriages_1878 = marriage_records(
                              witness2=person("Никифор", "Уваров", "Мазаев"),
                              witness3=person("Петр", "Феодоров", "Телегин"),
                              witness4=person("Дмитрий", "Григорьев", "Головачев")),
-                    marriage(15, 23,
+                    marriage(15, 23, reviewed=False,
                              groom=person("Иван", "Дмитриев", "Мыльников"), groom_age=18, groom_marriage_num=1,
                              bride=person("Мария", "Гаврилова", "Щукина", residence="Алеменево", comment="дочь Гавриила Спиридонова Щукина"), bride_age=20,
                              relatives=[relative(person("Гавриил", "Спиридонов", "Щукин", residence="Алеменево"), Relationship.FATHER, "невеста")],

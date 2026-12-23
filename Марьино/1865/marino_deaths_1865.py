@@ -3,13 +3,13 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, CONSUMPTION, HERNIA, NATURAL
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW, SOLDIER_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.173 (Сергиевская церковь с. Эммануиловка, 1865).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Godparents and sureties from Марьино are written without a village; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.173 (Сергиевская церковь с. Эммануиловка, 1865).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-03.
+# ai: Godparents and sureties from Марьино are written without a village; the default residence stands for them.
 marino_deaths_1865 = death_records(
     "ГАРО", "627", "255", "173", "Эммануиловка", "Сергиевская", 1865,
     *death_month(Month.MARCH,
-                 death(3, Gender.MALE, 15, 17,
+                 death(3, Gender.MALE, 15, 17, reviewed=False,
                        deceased=person("Арефий", "Абрамов", "Мыльников"), age=63,
                        cause_of_death="от грудной боли"),
                  ),

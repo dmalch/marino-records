@@ -2,9 +2,9 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_SPOUSE, PEASANT_WIFE,
                                    SOLDIER_WIFE, TEMP_OBLIGED_PEASANT_MALE)
 
-# Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.677 (Сергиевская церковь с. Эммануиловка, 1864).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-02.
+# ai: Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
 marino_births_1864 = birth_records(
     "ГАРО", "627", "255", "677", "Эммануиловка", "Сергиевская", 1864,
     *birth_month(Month.JANUARY,
@@ -48,7 +48,7 @@ marino_births_1864 = birth_records(
                        god_parent2=person("Лукерья", "Андрѣева", "Калугина", status=PEASANT_SPOUSE)),
                  ),
     *birth_month(Month.APRIL,
-                 birth(11, Gender.MALE, 1, 5,
+                 birth(11, Gender.MALE, 1, 5, reviewed=False,
                        child=person("Василий"),
                        father=person("Иван", "Иванов", "Мыльников"),
                        mother=person("Татиана", "Макарова"),
@@ -82,7 +82,7 @@ marino_births_1864 = birth_records(
                        mother=person("Анна", "Родіонова", "Телегина", status=SOLDIER_WIFE),
                        god_parent1=person("Петръ", "Ѳеодоровъ", "Телегинъ"),
                        god_parent2=person("Агрипина", "Аѳанасьева", "Морина", status=PEASANT_SPOUSE)),
-                 birth(26, Gender.FEMALE, 25, 26,
+                 birth(26, Gender.FEMALE, 25, 26, reviewed=False,
                        child=person("Анна", comment="незаконнорожденная"),
                        mother=person("Васса", "Иванова", "Швейкина", status=SOLDIER_WIFE),
                        god_parent1=person("Алексей", "Абрамов", "Мыльников"),

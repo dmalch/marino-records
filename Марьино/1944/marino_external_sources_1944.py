@@ -1,6 +1,6 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, событие 1944 г. (ранение, награждение).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, событие 1944 г. (ранение, награждение).
 
 marino_external_sources_1944 = external_source_records(
     "Марьино",
@@ -17,7 +17,7 @@ marino_external_sources_1944 = external_source_records(
         date=EventDate(1944, Month.JUNE, 30),
         archive="Филиал ЦАМО (военно-медицинских документов)",
         fund="Ленинградская картотека. Госпиталь 2222",
-        archive_location="шкаф: Мыльников В - Назаров Г, ящик 279-03",
+        archive_location="шкаф: Мыльников В - Назаров Г, ящик 279-03", reviewed=False,
     ),
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
@@ -38,10 +38,10 @@ marino_external_sources_1944 = external_source_records(
         archive="ЦАМО",
         fund="33",
         inventory="690155",
-        case="5867",
+        case="5867", reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Николай", "Николаевич", "Воробьев", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/kld-card_ran104854913/",

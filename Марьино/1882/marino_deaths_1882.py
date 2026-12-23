@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, DECREPITUDE, HEADACHE
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.282 (Сергиевская церковь с. Эммануиловка, 1882).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Part 3 was photographed on the verso pages only; the male count restarts in March and
-# jumps from 19 to 26 in December, and those numbers are kept as written.
+# ai: Source: ГАРО ф.627 оп.255 д.282 (Сергиевская церковь с. Эммануиловка, 1882).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Part 3 was photographed on the verso pages only; the male count restarts in March and
+# ai: jumps from 19 to 26 in December, and those numbers are kept as written.
 marino_deaths_1882 = death_records(
     "ГАРО", "627", "255", "282", "Эммануиловка", "Сергиевская", 1882,
     *death_month(Month.MARCH,
@@ -27,8 +27,8 @@ marino_deaths_1882 = death_records(
                  death(15, Gender.MALE, 26, 28, reviewed=False,
                        deceased=person("Яковъ", "Ивановъ", "Жарковъ", comment="имя у края строки читается неуверенно; в 1881 г. (рожд. м.№16) «Яковъ Ивановъ Жарковъ» — отец Семена"), age=37,
                        comment="причина «отъ при…» — «припадковъ»?"),
-                 death(14, Gender.FEMALE, 1, 3,
-                       deceased=person("Агриппина"), age=None,  # возраст в записи неразборчив
+                 death(14, Gender.FEMALE, 1, 3, reviewed=False,
+                       deceased=person("Агриппина"), age=None,  # ai: возраст в записи неразборчив
                        relatives=[relative(person("Иван", last_name_orig="Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),
                  ),

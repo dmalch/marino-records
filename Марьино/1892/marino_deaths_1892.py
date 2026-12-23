@@ -3,9 +3,9 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLD, DIARRHEA, FEVER, HEADACHE
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.388 (Сергиевская церковь с. Эммануиловка, 1892).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# The age column runs into the gutter; ages that cannot be read are left out with a comment.
+# ai: Source: ГАРО ф.627 оп.255 д.388 (Сергиевская церковь с. Эммануиловка, 1892).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: The age column runs into the gutter; ages that cannot be read are left out with a comment.
 marino_deaths_1892 = death_records(
     "ГАРО", "627", "255", "388", "Эммануиловка", "Сергиевская", 1892,
     *death_month(Month.JANUARY,
@@ -61,12 +61,12 @@ marino_deaths_1892 = death_records(
                        relatives=[relative(person("Иванъ", "Егоровъ", "Телѣгинъ", comment="в книге «Телегинъ»"), Relationship.HUSBAND)],
                        cause_of_death=COLD,
                        comment="графа лет у корешка не читается; вдовец венчан вторым браком 11.10.1892 (ч. 2 №13)"),
-                 death(11, Gender.MALE, 26, 27,
+                 death(11, Gender.MALE, 26, 27, reviewed=False,
                        deceased=person("Иван", "Иванов", "Мыльников"), age=65,
                        cause_of_death="холера"),
                  ),
     *death_month(Month.DECEMBER,
-                 death(23, Gender.FEMALE, 2, 3,
+                 death(23, Gender.FEMALE, 2, 3, reviewed=False,
                        deceased=person("Матрона", "Иванова", "Мыльникова", status=PEASANT_MAIDEN), age=20,
                        cause_of_death="?"),
                  ),

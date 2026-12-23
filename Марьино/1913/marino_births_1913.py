@@ -1,11 +1,11 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.279 д.56 (Сергиевская церковь с. Эммануиловка, 1913).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# The 1913 album is shot with the book barely open: the first words of every godparent
-# line vanish into the gutter on both frames, so patronymics and surnames there are
-# often missing and are left out rather than guessed.
+# ai: Source: ГАРО ф.627 оп.279 д.56 (Сергиевская церковь с. Эммануиловка, 1913).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: The 1913 album is shot with the book barely open: the first words of every godparent
+# ai: line vanish into the gutter on both frames, so patronymics and surnames there are
+# ai: often missing and are left out rather than guessed.
 marino_births_1913 = birth_records(
     "ГАРО", "627", "279", "56", "Эммануиловка", "Сергиевская", 1913,
     *birth_month(Month.JANUARY,
@@ -29,7 +29,7 @@ marino_births_1913 = birth_records(
                        god_parent2=person("Анна", "?", "Соснина", comment="отчество в корешке, видно «…шева»")),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(5, Gender.FEMALE, 20, 21,
+                 birth(5, Gender.FEMALE, 20, 21, reviewed=False,
                        child=person("Евдокия"),
                        father=person("Николай", "Егоров", "Мыльников"),
                        mother=person("Степанида", "Петрова"),
@@ -79,7 +79,7 @@ marino_births_1913 = birth_records(
                        mother=person("Анастасія", "Григорьева"),
                        god_parent1=person("Николай", "Ѳеофановъ", "Сауткинъ", residence="Купля"),
                        god_parent2=person("Стефанида", "Димитріева", "Кузнецова", status=MAIDEN, residence="Купля", comment="деревня названа одна на обоих восприемников — «Деревни Купли»")),
-                 birth(18, Gender.FEMALE, 15, 15,
+                 birth(18, Gender.FEMALE, 15, 15, reviewed=False,
                        child=person("Параскева"),
                        father=person("Иван", "Семенов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),
@@ -111,7 +111,7 @@ marino_births_1913 = birth_records(
                        mother=person("Параскева", "Сергѣева"),
                        god_parent1=person("Ѳеодоръ", "Сергѣевъ", "Швейкинъ"),
                        god_parent2=person("Матрона", "Сергѣева", "Швейкина", status=MAIDEN)),
-                 birth(20, Gender.MALE, 30, 30,
+                 birth(20, Gender.MALE, 30, 30, reviewed=False,
                        child=person("Иоанн"),
                        father=person("Василий", "Семенов", "Мыльников"),
                        mother=person("Татьяна", "Павлова"),

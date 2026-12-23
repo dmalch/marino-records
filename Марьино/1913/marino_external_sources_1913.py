@@ -1,15 +1,15 @@
 from verso.ru.dsl import EventDate, Month, criminal_record, external_source_records, person
 from verso.ru.dsl.statuses import PEASANT_MALE
 
-# Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
-# Милютин Иван Михайлов — д. Важная, Шаморгской вол. — второй из трёх приговоров
-# одного человека (запись ссылается на приговор 1912 г. № 142080). Профиль —
-# намеренный дубль для сверки при консолидации.
+# ai: Судимость («Ведомости справок о судимости 1870–1927», familio.org /catalogs/vss/).
+# ai: Милютин Иван Михайлов — д. Важная, Шаморгской вол. — второй из трёх приговоров
+# ai: одного человека (запись ссылается на приговор 1912 г. № 142080). Профиль —
+# ai: намеренный дубль для сверки при консолидации.
 marino_external_sources_1913 = external_source_records(
     "Марьино",
     criminal_record(
         person("Иванъ", "Михайловъ", "Милютинъ", status=PEASANT_MALE, residence="Важная"),
-        age=19,  # → birth year derived: 1913 − 19 = 1894
+        age=19,  # ai: → birth year derived: 1913 − 19 = 1894
         record_number=92278,
         page="304",
         date=EventDate(1913, Month.OCTOBER, 27),

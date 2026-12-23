@@ -2,10 +2,10 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_SON,
                                    PEASANT_SPOUSE, PROPRIETOR_PEASANT_MALE, SOLDIER, SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.219 (Сергиевская церковь с. Эммануиловка, 1875).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-14.
-# The album is phone photos of a screen with heavy moiré; many readings are uncertain and
-# say so in their comments.
+# ai: Source: ГАРО ф.627 оп.255 д.219 (Сергиевская церковь с. Эммануиловка, 1875).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-14.
+# ai: The album is phone photos of a screen with heavy moiré; many readings are uncertain and
+# ai: say so in their comments.
 marino_births_1875 = birth_records(
     "ГАРО", "627", "255", "219", "Эммануиловка", "Сергиевская", 1875,
     *birth_month(Month.JANUARY,

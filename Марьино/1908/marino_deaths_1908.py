@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, OLD_AGE
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.279 д.8 (Сергиевская церковь с. Эммануиловка, 1908).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.8 (Сергиевская церковь с. Эммануиловка, 1908).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1908 = death_records(
     "ГАРО", "627", "279", "8", "Эммануиловка", "Сергиевская", 1908,
     *death_month(Month.FEBRUARY,
@@ -18,7 +18,7 @@ marino_deaths_1908 = death_records(
                        cause_of_death=COLIC),
                  ),
     *death_month(Month.APRIL,
-                 death(6, Gender.FEMALE, 3, 5,
+                 death(6, Gender.FEMALE, 3, 5, reviewed=False,
                        deceased=person("Дарья"), age="3 нед",
                        relatives=[relative(person("Егор", "Иванов", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),

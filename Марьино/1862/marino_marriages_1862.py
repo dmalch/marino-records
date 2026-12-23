@@ -2,9 +2,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.169 (Сергиевская церковь с. Эммануиловка, 1862).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The sureties' village is not written in this book; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.169 (Сергиевская церковь с. Эммануиловка, 1862).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-01.
+# ai: The sureties' village is not written in this book; the default residence stands for them.
 marino_marriages_1862 = marriage_records(
     "ГАРО", "627", "255", "169", "Эммануиловка", "Сергиевская", 1862,
     *marriage_month(Month.APRIL,

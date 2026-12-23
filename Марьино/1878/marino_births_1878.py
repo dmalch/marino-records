@@ -3,19 +3,19 @@ from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MAIDEN, PEASA
                                    PEASANT_SPOUSE, PEASANT_WIFE, SOLDIER, SOLDIER_DAUGHTER,
                                    SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# This book writes the godparents' village («Той же деревни»).
+# ai: Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: This book writes the godparents' village («Той же деревни»).
 marino_births_1878 = birth_records(
     "ГАРО", "627", "255", "244", "Эммануиловка", "Сергиевская", 1878,
     *birth_month(Month.JANUARY,
-                 birth(5, Gender.FEMALE, 13, 15, reviewed=False,
+                 birth(5, Gender.FEMALE, 13, 15,
                        child=person("Татіана"),
-                       father=person("Степанъ", "Петровъ", "Кузнецовъ", residence="Мануилово"),
+                       father=person("Стефанъ", "Петровъ", "Кузнецовъ", residence="Мануилово"),
                        mother=person("Ксенія", "Степанова"),
                        god_parent1=person("Николай", "Степановъ", "Хахулинъ", residence="Мануилово"),
-                       god_parent2=person("Варвара", "Степанова", "Чадина", status=SOLDIER_DAUGHTER, comment="«солдатская дочь дѣвица»"),
-                       comment="из Марьина только восприемница"),
+                       god_parent2=person("Варвара", "Степанова", "Усадина", status=SOLDIER_DAUGHTER, comment="«солдатская дочь дѣвица»"),
+                       page="65об"),
                  birth(1, Gender.MALE, 13, 15, reviewed=False,
                        child=person("Яковъ"),
                        father=person("Егоръ", "Ивановъ", "Калугинъ"),
@@ -24,7 +24,7 @@ marino_births_1878 = birth_records(
                        god_parent2=person("Лукерья", "Андреева", "Калугина", status=SOLDIER_WIFE)),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(7, Gender.MALE, 26, 27,
+                 birth(7, Gender.MALE, 26, 27, reviewed=False,
                        child=person("Иван"),
                        father=person("Семен", "Иванов", "Мыльников"),
                        mother=person("Наталия", "Васильева"),
@@ -32,7 +32,7 @@ marino_births_1878 = birth_records(
                        god_parent2=person("Ксения", "Иванова", "Мыльникова", status=PEASANT_MAIDEN)),
                  ),
     *birth_month(Month.APRIL,
-                 birth(10, Gender.MALE, 1, 1,
+                 birth(10, Gender.MALE, 1, 1, reviewed=False,
                        child=person("Георгий"),
                        father=person("Иван", "Иванов", "Мыльников"),
                        mother=person("Татиана", "Макарова"),
@@ -63,7 +63,7 @@ marino_births_1878 = birth_records(
                        god_parent2=person("Анастасія", "Ѳеодорова", "Зрюева", status=MAIDEN)),
                  ),
     *birth_month(Month.DECEMBER,
-                 birth(27, Gender.FEMALE, 3, 6,
+                 birth(27, Gender.FEMALE, 3, 6, reviewed=False,
                        child=person("Анастасия"),
                        father=person("Никита", "Михеев", "Мазаев"),
                        mother=person("Евдокия", "Степанова"),

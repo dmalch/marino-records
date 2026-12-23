@@ -1,12 +1,12 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.279 д.37 (Сергиевская церковь с. Эммануиловка, 1911).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.37 (Сергиевская церковь с. Эммануиловка, 1911).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1911 = birth_records(
     "ГАРО", "627", "279", "37", "Эммануиловка", "Сергиевская", 1911,
     *birth_month(Month.JANUARY,
-                 birth(1, Gender.MALE, 1, 1,
+                 birth(1, Gender.MALE, 1, 1, reviewed=False,
                        child=person("Стефан"),
                        father=person("Григорий", "Петров", "Моисеев"),
                        mother=person("Феодосия", "Павлова"),
@@ -38,13 +38,13 @@ marino_births_1911 = birth_records(
                        mother=person("Татіана", "Иванова"),
                        god_parent1=person("?", "Ивановъ", "Свищовъ", comment="имя в корешке"),
                        god_parent2=person("Екатерина", "Иванова", "Свищова", status=MAIDEN, comment="имя читается неуверенно; дѣвица Екатерина Иванова Свищова венчана 17 апреля того же года (ч. 2 №5)")),
-                 birth(7, Gender.FEMALE, 10, 10,
+                 birth(7, Gender.FEMALE, 10, 10, reviewed=False,
                        child=person("Дарья"),
                        father=person("Иван", "Семенов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),
                        god_parent1=person("Василий", "?тев", "Швейкин", comment="отчество неразборчиво"),
                        god_parent2=person("Татьяна", "Павлова", "Мыльникова")),
-                 birth(8, Gender.FEMALE, 10, 10,
+                 birth(8, Gender.FEMALE, 10, 10, reviewed=False,
                        child=person("Матрона"),
                        father=person("Иван", "Семенов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),

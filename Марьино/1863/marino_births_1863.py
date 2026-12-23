@@ -2,19 +2,19 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_SPOUSE,
                                    PEASANT_WIFE, SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.171 (Сергиевская церковь с. Эммануиловка, 1863).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.171 (Сергиевская церковь с. Эммануиловка, 1863).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-02.
+# ai: Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
 marino_births_1863 = birth_records(
     "ГАРО", "627", "255", "171", "Эммануиловка", "Сергиевская", 1863,
     *birth_month(Month.JANUARY,
-                 birth(5, Gender.FEMALE, 5, 6,
+                 birth(5, Gender.FEMALE, 5, 6, reviewed=False,
                        child=person("Татьяна"),
                        father=person("Дмитрий", "Арефиев", "Мыльников"),
                        mother=person("Матрона", "Яковлева"),
                        god_parent1=person("Борис", "Григорьев", "Жарков"),
                        god_parent2=person("Анна", "Степанова", "Авсянкина", status=PEASANT_SPOUSE)),
-                 birth(6, Gender.FEMALE, 7, 13,
+                 birth(6, Gender.FEMALE, 7, 13, reviewed=False,
                        child=person("Татьяна"),
                        father=person("Аким", "Пантелеев", "Коржевенков"),
                        mother=person("Марина", "Иванова"),

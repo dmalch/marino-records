@@ -3,9 +3,9 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import CONSUMPTION, DECREPITUDE, OLD_AGE
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.227 (Сергиевская церковь с. Эммануиловка, 1876).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-17.
-# The scans are phone photos of a screen (moiré).
+# ai: Source: ГАРО ф.627 оп.255 д.227 (Сергиевская церковь с. Эммануиловка, 1876).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-17.
+# ai: The scans are phone photos of a screen (moiré).
 marino_deaths_1876 = death_records(
     "ГАРО", "627", "255", "227", "Эммануиловка", "Сергиевская", 1876,
     *death_month(Month.FEBRUARY,

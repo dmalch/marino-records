@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, SOLDIER
 
-# Source: ГАРО ф.627 оп.279 д.17 (Сергиевская церковь с. Эммануиловка, 1909).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.279 д.17 (Сергиевская церковь с. Эммануиловка, 1909).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1909 = birth_records(
     "ГАРО", "627", "279", "17", "Эммануиловка", "Сергиевская", 1909,
     *birth_month(Month.JANUARY,
@@ -42,7 +42,7 @@ marino_births_1909 = birth_records(
                        god_parent2=person("Татіана", "Андреева", "Калугина")),
                  ),
     *birth_month(Month.OCTOBER,
-                 birth(21, Gender.FEMALE, 17, 18,
+                 birth(21, Gender.FEMALE, 17, 18, reviewed=False,
                        child=person("Елисавета"),
                        father=person("Николай", "Егоров", "Мыльников"),
                        mother=person("Степанида", "Петрова"),
@@ -62,7 +62,7 @@ marino_births_1909 = birth_records(
                        god_parent2=person("Ксенія", "", "Суслякова", residence="Мануилово", comment="отчество в книге не записано")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(24, Gender.MALE, 3, 4,
+                 birth(24, Gender.MALE, 3, 4, reviewed=False,
                        child=person("Георгий"),
                        father=person("Георгий", "Иванов", "Мыльников"),
                        mother=person("Татьяна", "Тимофеева"),
@@ -76,7 +76,7 @@ marino_births_1909 = birth_records(
                        mother=person("Гликерія", "Данилова"),
                        god_parent1=person("Алексѣй", "Васильевъ", "Калугинъ"),
                        god_parent2=person("Анастасія", "Павлова", "Зрюева")),
-                 birth(29, Gender.FEMALE, 8, 8,
+                 birth(29, Gender.FEMALE, 8, 8, reviewed=False,
                        child=person("Анна"),
                        father=person("Иван", "Петров", "Моисеев"),
                        mother=person("Степанида", "Тимофеева"),

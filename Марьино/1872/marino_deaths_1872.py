@@ -4,9 +4,9 @@ from verso.ru.dsl.causes_of_death import (CHILDBIRTH, COLIC, DIARRHEA, HEADACHE,
                                           SUFFOCATION)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_SPOUSE, SOLDIER_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-07.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
 marino_deaths_1872 = death_records(
     "ГАРО", "627", "255", "201", "Эммануиловка", "Сергиевская", 1872,
     *death_month(Month.FEBRUARY,

@@ -3,9 +3,9 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import CHILDBIRTH, COLIC, DROPSY, FEVER
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.167 (Сергиевская церковь с. Эммануиловка, 1861).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album's part 3 ends with October; no November–December burials are photographed.
+# ai: Source: ГАРО ф.627 оп.255 д.167 (Сергиевская церковь с. Эммануиловка, 1861).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-01.
+# ai: The album's part 3 ends with October; no November–December burials are photographed.
 marino_deaths_1861 = death_records(
     "ГАРО", "627", "255", "167", "Эммануиловка", "Сергиевская", 1861,
     *death_month(Month.FEBRUARY,

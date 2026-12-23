@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.503 (Сергиевская церковь с. Эммануиловка, 1901).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.503 (Сергиевская церковь с. Эммануиловка, 1901).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1901 = birth_records(
     "ГАРО", "627", "255", "503", "Эммануиловка", "Сергиевская", 1901,
     *birth_month(Month.JANUARY,
@@ -14,7 +14,7 @@ marino_births_1901 = birth_records(
                        god_parent2=person("Анна", "Гавріилова", "Оськина", residence="Важная")),
                  ),
     *birth_month(Month.MARCH,
-                 birth(9, Gender.MALE, 3, 4,
+                 birth(9, Gender.MALE, 3, 4, reviewed=False,
                        child=person("Иаков"),
                        father=person("Даниил", "Димитриев", "Головачев"),
                        mother=person("Васса", "Евфимиева"),
@@ -36,7 +36,7 @@ marino_births_1901 = birth_records(
                        god_parent2=person("Елена", "Стефанова", "Иванашкина", residence="Каргашино")),
                  ),
     *birth_month(Month.MAY,
-                 birth(15, Gender.MALE, 5, 6,
+                 birth(15, Gender.MALE, 5, 6, reviewed=False,
                        child=person("Николай"),
                        father=person("Георгий", "Иоаннов", "Мыльников"),
                        mother=person("Татьяна", "Тимофеева"),
@@ -66,7 +66,7 @@ marino_births_1901 = birth_records(
                        god_parent2=person("Татіана", "Михайлова", "Милютина", status=MAIDEN, residence="Важная")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(29, Gender.FEMALE, 6, 7,
+                 birth(29, Gender.FEMALE, 6, 7, reviewed=False,
                        child=person("Матрона"),
                        father=person("Иоанн", "Симеонов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),

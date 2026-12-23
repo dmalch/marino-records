@@ -2,13 +2,13 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE,
                                    PEASANT_SPOUSE, PEASANT_WIFE, SOLDIER, SOLDIER_LEGAL_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.169 (Сергиевская церковь с. Эммануиловка, 1862).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.169 (Сергиевская церковь с. Эммануиловка, 1862).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-01.
+# ai: Godparents and sureties from Марьино are mostly written without a village; the default residence stands for them.
 marino_births_1862 = birth_records(
     "ГАРО", "627", "255", "169", "Эммануиловка", "Сергиевская", 1862,
     *birth_month(Month.JANUARY,
-                 birth(1, Gender.FEMALE, 11, 14,
+                 birth(1, Gender.FEMALE, 11, 14, reviewed=False,
                        child=person("Ксения"),
                        father=person("Иван", "Иванов", "Мыльников"),
                        mother=person("Татиана", "Макарова"),
@@ -16,17 +16,17 @@ marino_births_1862 = birth_records(
                        god_parent2=person("Лукерья", "Дмитриева", status=PEASANT_SPOUSE)),
                  ),
     *birth_month(Month.FEBRUARY,
-                 birth(6, Gender.MALE, 27, 28,
+                 birth(6, Gender.MALE, 27, 28, reviewed=False,
                        child=person("Герасим"),
                        father=person("Михаил", "Кирилов", "Свищов"),
                        mother=person("Устинья", "Павлова"),
                        god_parent1=person("Василий", "Андреев", status="заштатный священник"),
                        god_parent2=person("Екатерина", "Иванова", "Мыльникова", status=PEASANT_SPOUSE)),
-                 # Близнец Герасима (та же семья/дата). В МК раздельная нумерация:
-                 # Герасим — мужской реестр №6, Евдокия — женский реестр №6. Оба «№6»
-                 # дали бы одинаковый res_name у отца/матери/союза → «6ж» для уникальности
-                 # (дубль родителей сведётся в будущем проходе консолидации).
-                 birth("6ж", Gender.FEMALE, 27, 28,
+                 # ai: Близнец Герасима (та же семья/дата). В МК раздельная нумерация:
+                 # ai: Герасим — мужской реестр №6, Евдокия — женский реестр №6. Оба «№6»
+                 # ai: дали бы одинаковый res_name у отца/матери/союза → «6ж» для уникальности
+                 # ai: (дубль родителей сведётся в будущем проходе консолидации).
+                 birth("6ж", Gender.FEMALE, 27, 28, reviewed=False,
                        child=person("Евдокия"),
                        father=person("Михаил", "Кирилов", "Свищов"),
                        mother=person("Устинья", "Павлова"),

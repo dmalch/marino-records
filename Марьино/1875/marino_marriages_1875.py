@@ -4,9 +4,9 @@ from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_GIRL, PEASANT_DAUGHTER_MAIDE
                                    PEASANT_MAIDEN, PEASANT_MALE, PEASANT_WIDOW,
                                    PROPRIETOR_PEASANT_MALE, SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.219 (Сергиевская церковь с. Эммануиловка, 1875).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-14.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.219 (Сергиевская церковь с. Эммануиловка, 1875).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-14.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
 marino_marriages_1875 = marriage_records(
     "ГАРО", "627", "255", "219", "Эммануиловка", "Сергиевская", 1875,
     *marriage_month(Month.APRIL,

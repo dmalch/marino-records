@@ -4,9 +4,9 @@ from verso.ru.dsl.causes_of_death import DECREPITUDE
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW,
                                    PROPRIETOR_PEASANT_MALE, SOLDIER)
 
-# Source: ГАРО ф.627 оп.255 д.190 (Сергиевская церковь с. Эммануиловка, 1870).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album is phone photos of a screen and the ink has faded; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.190 (Сергиевская церковь с. Эммануиловка, 1870).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-04.
+# ai: The album is phone photos of a screen and the ink has faded; uncertain readings say so.
 marino_deaths_1870 = death_records(
     "ГАРО", "627", "255", "190", "Эммануиловка", "Сергиевская", 1870,
     *death_month(Month.FEBRUARY,

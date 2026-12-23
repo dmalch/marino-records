@@ -1,22 +1,26 @@
 from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, death_month,
                           death_records, page, person, relative)
 from verso.ru.dsl.causes_of_death import CONSUMPTION, COUGH, DROPSY, NATURAL, PLEURISY, SMALLPOX
-from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, WIDOW
+from corpus.statuses import (NARYSHKIN_DL_PEASANT_FEMALE, NARYSHKIN_DL_PEASANT_MALE,
+                             NARYSHKIN_DL_PEASANT_WIDOW)
 
-# Source: ГАРО ф.627 оп.255 д.83 — сборник МК Шацкого уезда за 1839 г., раздел Богоявленской
-# церкви с. Шаморга (скачан из ЕГИС АНРО). Умершие — сканы 0166–0179, лл. 196–209 карандашом
-# (34–47 чернилами). Read for Марьино on 2026-10-31; held as reviewed=False until the owner
-# proofreads the scans. Only the entries headed «Деревни Марьиной» are taken. Left out, because
-# no village is named (so the book counts them as Шаморга's), though the surnames are Марьино's:
-#   ж. №34, 25/27.08 — «Петра Спиридонова Енишкина дочь Елена», 2 мес., отъ колотья (л. 204об);
-#   м. №19, 27/28.08 — «Павла Арсеньева Мо…на сынъ Павелъ», 1, отъ поноса (л. 204об).
+# ai: Source: ГАРО ф.627 оп.255 д.83 — сборник МК Шацкого уезда за 1839 г., раздел Богоявленской
+# ai: церкви с. Шаморга (скачан из ЕГИС АНРО). Умершие — сканы 0166–0179, лл. 196–209 карандашом
+# ai: (34–47 чернилами). Read for Марьино on 2026-10-31; held as reviewed=False until the owner
+# ai: proofreads the scans. Only the entries headed «Деревни Марьиной» are taken. Left out, because
+# ai: no village is named (so the book counts them as Шаморга's), though the surnames are Марьино's:
+# ai:   ж. №34, 25/27.08 — «Петра Спиридонова Енишкина дочь Елена», 2 мес., отъ колотья (л. 204об);
+# ai:   м. №19, 27/28.08 — «Павла Арсеньева Мо…на сынъ Павелъ», 1, отъ поноса (л. 204об).
+# ai: Статус по умолчанию — крестьяне помещика Д. Л. Нарышкина: над записями села книга пишет
+# ai: «Села Шаморги … Дмитрія Львовича Нарышкина крестьяне», деревни ниже — «того жъ господина»
+# ai: (так решил владелец 20.12.2026; corpus/statuses_marino.py).
 marino_deaths_1839 = death_records(
     "ГАРО", "627", "255", "83", "Шаморга", "Богоявленская", 1839,
     *page("198об-199",
           *death_month(Month.MAY,
                        death(7, Gender.MALE, 24, 26,
                              deceased=person("Иванъ"), age=3,
-                             relatives=[relative(person("Козьма", "Яковлевъ", comment="фамилия не записана; ср. Козьма Яковлевъ Кирпичевъ, отец невесты в венчании №10 того же года"), Relationship.FATHER)],
+                             relatives=[relative(person("Казма", "Яковлевъ", comment="фамилия не записана; ср. Козьма Яковлевъ Кирпичевъ, отец невесты в венчании №10 того же года"), Relationship.FATHER)],
                              cause_of_death=SMALLPOX),
                        ),
           ),
@@ -24,7 +28,7 @@ marino_deaths_1839 = death_records(
           *death_month(Month.JUNE,
                        death(8, Gender.MALE, 5, 7,
                              deceased=person("Стефанъ"), age=1,
-                             relatives=[relative(person("Андрей", "Сергѣевъ", "Буряковъ", comment="отчество и фамилия прочитаны неуверенно"), Relationship.FATHER)],
+                             relatives=[relative(person("Андрей", "Сергѣевъ", "Буряковъ"), Relationship.FATHER)],
                              cause_of_death=COUGH),
                        ),
           ),
@@ -32,7 +36,7 @@ marino_deaths_1839 = death_records(
           *death_month(Month.JUNE,
                        death(19, Gender.FEMALE, 23, 24,
                              deceased=person("Матрона"), age=1,
-                             relatives=[relative(person("Ѳеодоръ", "Абрамовъ", "Бляховъ", comment="фамилия прочитана неуверенно, как у жениха венчания №10 («Абрама Игнатова Бляхова сынъ»)"), Relationship.FATHER)],
+                             relatives=[relative(person("Ѳеодоръ", "Абрамовъ", "Бѣляковъ"), Relationship.FATHER)],
                              cause_of_death=PLEURISY),
                        ),
           *death_month(Month.JULY,
@@ -46,8 +50,8 @@ marino_deaths_1839 = death_records(
           *death_month(Month.JULY,
                        death(24, Gender.FEMALE, 19, 21,
                              deceased=person("Агрипина", "Васильева"), age=53,
-                             relatives=[relative(person("Василій", "Александровъ", "Енишкинъ"), Relationship.HUSBAND)],
-                             cause_of_death=DROPSY, comment="«отъ водяной болѣзни»; мать жениха венчания №13 того же года"),
+                             relatives=[relative(person("Василій", "Александровъ", "Епишкинъ"), Relationship.HUSBAND)],
+                             cause_of_death=DROPSY),
                        ),
           ),
     *page("202об-203",
@@ -61,17 +65,16 @@ marino_deaths_1839 = death_records(
     *page("203об-204",
           *death_month(Month.AUGUST,
                        death(16, Gender.MALE, 18, 19,
-                             deceased=person("Семенъ", "Евсеевъ", "Енишкинъ"), age=40,
+                             deceased=person("Семенъ", "Евтеевъ", "Епишкинъ"), age=40,
                              cause_of_death=CONSUMPTION),
                        ),
           ),
     *page("204об-205",
           *death_month(Month.AUGUST,
                        death(17, Gender.MALE, 18, 20,
-                             deceased=person("Іоаннъ"), age=None,
-                             relatives=[relative(person("Дмитрій", "Ѳоминъ"), Relationship.FATHER)],
-                             cause_of_death=PLEURISY,
-                             comment="в графе лет — «мѣс.», число не разобрано: младенец"),
+                             deceased=person("Іоаннъ"), age="1 мес",
+                             relatives=[relative(person("Дмитрій", "Фоминъ"), Relationship.FATHER)],
+                             cause_of_death=PLEURISY),
                        ),
           ),
     *page("206об-207",
@@ -84,10 +87,9 @@ marino_deaths_1839 = death_records(
     *page("207об-208",
           *death_month(Month.DECEMBER,
                        death(43, Gender.FEMALE, 11, 13,
-                             deceased=person("Настасья", "Петрова", "Морина", status=WIDOW), age=69,
+                             deceased=person("Настасья", "Петрова", "Морина", status=NARYSHKIN_DL_PEASANT_WIDOW), age=69,
                              cause_of_death=NATURAL),
                        ),
           ),
-    defaults=RecordDefaults(residence="Марьино", status_male=PEASANT_MALE, status_female=PEASANT_FEMALE),
-    reviewed=False,
+    defaults=RecordDefaults(residence="Марьино", status_male=NARYSHKIN_DL_PEASANT_MALE, status_female=NARYSHKIN_DL_PEASANT_FEMALE),
 )

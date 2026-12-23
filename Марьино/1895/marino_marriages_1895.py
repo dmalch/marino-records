@@ -3,8 +3,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE,
                                    PEASANT_WIDOW)
 
-# Source: ГАРО ф.627 оп.255 д.425 (Сергиевская церковь с. Эммануиловка, 1895).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.425 (Сергиевская церковь с. Эммануиловка, 1895).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_marriages_1895 = marriage_records(
     "ГАРО", "627", "255", "425", "Эммануиловка", "Сергиевская", 1895,
     *marriage_month(Month.JULY,

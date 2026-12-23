@@ -3,14 +3,14 @@ from verso.ru.dsl.statuses import (DEACON, PEASANT_FEMALE, PEASANT_MAIDEN, PEASA
                                    PEASANT_SPOUSE, PROPRIETOR_PEASANT_MALE, SOLDIER, SOLDIER_SPOUSE,
                                    SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
-# This book writes the godparents' village; «Той же деревни» is Марьино.
+# ai: Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: This book writes the godparents' village; «Той же деревни» is Марьино.
 marino_births_1874 = birth_records(
     "ГАРО", "627", "255", "213", "Эммануиловка", "Сергиевская", 1874,
     *birth_month(Month.JANUARY,
-                 birth(2, Gender.FEMALE, 26, 27,
+                 birth(2, Gender.FEMALE, 26, 27, reviewed=False,
                        child=person("Анна"),
                        father=person("Иван", "Иванов", "Мыльников", status=PROPRIETOR_PEASANT_MALE),
                        mother=person("Татьяна", "Макарова"),

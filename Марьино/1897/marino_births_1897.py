@@ -2,10 +2,10 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE,
                                    PEASANT_WIFE, PRIEST)
 
-# Source: ГАРО ф.627 оп.255 д.452 (Сергиевская церковь с. Эммануиловка, 1897).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Until November the scribe writes no village for the godparents; the default residence
-# stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.452 (Сергиевская церковь с. Эммануиловка, 1897).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Until November the scribe writes no village for the godparents; the default residence
+# ai: stands for them.
 marino_births_1897 = birth_records(
     "ГАРО", "627", "255", "452", "Эммануиловка", "Сергиевская", 1897,
     *birth_month(Month.JANUARY,
@@ -31,7 +31,7 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Александра", "Сергѣева", "Швейкина", status=MAIDEN)),
                  ),
     *birth_month(Month.MARCH,
-                 birth(9, Gender.MALE, 5, 7,
+                 birth(9, Gender.MALE, 5, 7, reviewed=False,
                        child=person("Василий"),
                        father=person("Иван", "Петров", "Моисеев"),
                        mother=person("Стефанида", "Матвеева"),
@@ -39,7 +39,7 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Евдокия", "Матвеева", "Кукакина", status=MAIDEN)),
                  ),
     *birth_month(Month.APRIL,
-                 birth(11, Gender.MALE, 5, 6,
+                 birth(11, Gender.MALE, 5, 6, reviewed=False,
                        child=person("Егор"),
                        father=person("Михаил", "Андреев", "Милютин"),
                        mother=person("Евдокия", "Андреева"),
@@ -47,7 +47,7 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Стефанида", "Андреева", "Воронина", status=MAIDEN),
                        comment="запись «11 и 12» на двух младенцев (Егор и Аникита); "
                                "восприемники разбиты по порядку упоминания"),
-                 birth(12, Gender.MALE, 5, 6,
+                 birth(12, Gender.MALE, 5, 6, reviewed=False,
                        child=person("Аникита"),
                        father=person("Михаил", "Андреев", "Милютин"),
                        mother=person("Евдокия", "Андреева"),
@@ -55,7 +55,7 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Мария", "Михайлова", "Коржавина"),
                        comment="запись «11 и 12» на двух младенцев (Егор и Аникита); "
                                "восприемники разбиты по порядку упоминания"),
-                 birth(12, Gender.FEMALE, 14, 15,
+                 birth(12, Gender.FEMALE, 14, 15, reviewed=False,
                        child=person("Ирина"),
                        father=person("Егор", "Иванов", "Мыльников"),
                        mother=person("Татьяна", "Тимофеева"),
@@ -71,7 +71,7 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Матрона", "Григорьева", "Губанова", status=MAIDEN)),
                  ),
     *birth_month(Month.JUNE,
-                 birth(21, Gender.MALE, 16, 17,
+                 birth(21, Gender.MALE, 16, 17, reviewed=False,
                        child=person("Иван"),
                        father=person("Алексей", "Акимов", "Коржавин"),
                        mother=person("Анна", "Егорова"),
@@ -87,13 +87,13 @@ marino_births_1897 = birth_records(
                        god_parent2=person("Анастасія", "Тимоѳеева", "Калугина")),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(25, Gender.MALE, 1, 2,
+                 birth(25, Gender.MALE, 1, 2, reviewed=False,
                        child=person("Михаил"),
                        father=person("Егор", "Феодоров", "Зрюев"),
                        mother=person("Анастасия", "Петрова"),
                        god_parent1=person("Даниил", "Леонтьев", "Епишкин"),
                        god_parent2=person("Анна", "Егорова", "Коржавина")),
-                 birth(28, Gender.MALE, 8, 9,
+                 birth(28, Gender.MALE, 8, 9, reviewed=False,
                        child=person("Феодор"),
                        father=person("Захарий", "Назаров", "Калугин"),
                        mother=person("Екатерина", "Тимофеева"),

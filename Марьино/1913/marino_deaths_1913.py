@@ -2,9 +2,9 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
                           death_records, person, relative)
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.279 д.56 (Сергиевская церковь с. Эммануиловка, 1913).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Ages stand in a narrow column at the gutter of the verso; a bare number is years.
+# ai: Source: ГАРО ф.627 оп.279 д.56 (Сергиевская церковь с. Эммануиловка, 1913).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Ages stand in a narrow column at the gutter of the verso; a bare number is years.
 marino_deaths_1913 = death_records(
     "ГАРО", "627", "279", "56", "Эммануиловка", "Сергиевская", 1913,
     *death_month(Month.JANUARY,

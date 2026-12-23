@@ -3,9 +3,9 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import CONSUMPTION, DIARRHEA, DROPSY, SCARLATINA, SMALLPOX
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# After July the burials continue on a hand-ruled inserted leaf (frame 36).
+# ai: Source: ГАРО ф.627 оп.255 д.244 (Сергиевская церковь с. Эммануиловка, 1878).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: After July the burials continue on a hand-ruled inserted leaf (frame 36).
 marino_deaths_1878 = death_records(
     "ГАРО", "627", "255", "244", "Эммануиловка", "Сергиевская", 1878,
     *death_month(Month.JANUARY,
@@ -21,7 +21,7 @@ marino_deaths_1878 = death_records(
                        deceased=person("Василій"), age=2,
                        relatives=[relative(person("Алексѣй", "Михайловъ", "Головачевъ"), Relationship.FATHER)],
                        comment="причина «отъ Кош…» — не разобрана"),
-                 death(4, Gender.FEMALE, 24, 26,
+                 death(4, Gender.FEMALE, 24, 26, reviewed=False,
                        deceased=person("Матрена"), age=5,
                        relatives=[relative(person("Анисим", "Пантелеймонов", "Коржевников"), Relationship.FATHER)],
                        cause_of_death=DIARRHEA),

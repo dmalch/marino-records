@@ -1,8 +1,8 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.563 (Сергиевская церковь с. Эммануиловка, 1906).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.563 (Сергиевская церковь с. Эммануиловка, 1906).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_births_1906 = birth_records(
     "ГАРО", "627", "255", "563", "Эммануиловка", "Сергиевская", 1906,
     *birth_month(Month.FEBRUARY,
@@ -20,7 +20,7 @@ marino_births_1906 = birth_records(
                        mother=person("Анна", "Ильина"),
                        god_parent1=person("Николай", "Павловъ", "Калугинъ"),
                        god_parent2=person("Марія", "Никитина", "Енишкина")),
-                 birth(7, Gender.MALE, 3, 4,
+                 birth(7, Gender.MALE, 3, 4, reviewed=False,
                        child=person("Георгий"),
                        father=person("Егор", "Иванов", "Мыльников"),
                        mother=person("Татьяна", "Борисова"),
@@ -34,7 +34,7 @@ marino_births_1906 = birth_records(
                        god_parent2=person("Анастасія", "", "Кирпичева", comment="отчество в книге не записано")),
                  ),
     *birth_month(Month.JUNE,
-                 birth(16, Gender.MALE, 10, 11,
+                 birth(16, Gender.MALE, 10, 11, reviewed=False,
                        child=person("Сергей"),
                        father=person("Иван", "Семенов", "Мыльников"),
                        mother=person("Александра", "Сергеева"),
@@ -50,7 +50,7 @@ marino_births_1906 = birth_records(
                        god_parent2=person("Василисса", "Васильева", "Кузюкова", status=MAIDEN)),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(23, Gender.MALE, 26, 28,
+                 birth(23, Gender.MALE, 26, 28, reviewed=False,
                        child=person("Иоанн"),
                        father=person("Алексей", "Иоакимов", "Коржавин"),
                        mother=person("Анна", "Егорова"),

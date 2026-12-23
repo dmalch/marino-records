@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "66d260c4c93da08b2205361c572d82e17c94f705"
-made_at = "2026-12-03T12:13:46+00:00"
-verso_tag = "v0.1.62"
-verso_commit = "74f7aec19efb49b83c999aa67e1a6163ecde6cb1"
+source_commit = "85f86ded72625b97689d735e439a08cb8120f558"
+made_at = "2026-12-23T20:51:03+00:00"
+verso_tag = "v0.1.89"
+verso_commit = "7d57b6faf950a37df3b9674b1053308137ecf33f"
 dsl_files = 172
 files = [
   ".github/workflows/ci.yml",
@@ -13,11 +13,14 @@ files = [
   "LICENSE",
   "Makefile",
   "README.md",
+  "corpus/__init__.py",
   "corpus/names/forms.tsv",
   "corpus/names/names.tsv",
   "corpus/names/patronymics.tsv",
   "corpus/names/translit.tsv",
   "corpus/places.toml",
+  "corpus/statuses.py",
+  "corpus/statuses_marino.py",
   "dsllint.py",
   "dsllint_baseline.tsv",
   "pyproject.toml",
@@ -204,5 +207,6 @@ files = [
   "Марьино/docs/naming.md",
   "Марьино/docs/places.md",
   "Марьино/docs/timeline.md",
+  "Марьино/unreviewed_on_geni.tsv",
   "Марьино/village.toml",
 ]

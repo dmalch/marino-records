@@ -3,10 +3,10 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLIC, CONSUMPTION, SCARLATINA, SUFFOCATION, WHOOPING_COUGH
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, SOLDIER
 
-# Source: ГАРО ф.627 оп.255 д.338 (Сергиевская церковь с. Эммануиловка, 1887).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# The female age column of frame 37 (February – July) lies in the binding: those ages are
-# not recorded.
+# ai: Source: ГАРО ф.627 оп.255 д.338 (Сергиевская церковь с. Эммануиловка, 1887).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: The female age column of frame 37 (February – July) lies in the binding: those ages are
+# ai: not recorded.
 marino_deaths_1887 = death_records(
     "ГАРО", "627", "255", "338", "Эммануиловка", "Сергиевская", 1887,
     *death_month(Month.JANUARY,
@@ -21,7 +21,7 @@ marino_deaths_1887 = death_records(
                  death(3, Gender.MALE, 30, 31, reviewed=False,
                        deceased=person("Василій", "Ѳеофилактовъ", "Моисеевъ"), age=65,
                        cause_of_death=SUFFOCATION),
-                 death(2, Gender.FEMALE, 15, 16,
+                 death(2, Gender.FEMALE, 15, 16, reviewed=False,
                        deceased=person("Екатерина"), age="2 мес",
                        relatives=[relative(person("Семен", "Иванов", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=COLIC),

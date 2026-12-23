@@ -3,9 +3,9 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
 from verso.ru.dsl.statuses import (PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE,
                                    RETIRED_SOLDIER, SOLDIER, SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.201 (Сергиевская церковь с. Эммануиловка, 1872).
+# ai: Read in full for Марьино on 2026-09-27; read against the scans on the review page by 2026-10-07.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
 marino_marriages_1872 = marriage_records(
     "ГАРО", "627", "255", "201", "Эммануиловка", "Сергиевская", 1872,
     *marriage_month(Month.JUNE,

@@ -4,9 +4,9 @@ from verso.ru.dsl.causes_of_death import COLIC, DIARRHEA, DROPSY, SCARLATINA
 from verso.ru.dsl.statuses import (PEASANT_FEMALE, PEASANT_MALE, PEASANT_SPOUSE, SOLDIER,
                                    SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
-# Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
-# The album is phone photos of a screen with heavy moiré; uncertain readings say so.
+# ai: Source: ГАРО ф.627 оп.255 д.213 (Сергиевская церковь с. Эммануиловка, 1874).
+# ai: Read in full for Марьино on 2026-09-27; proofread in Verso on 2026-10-13.
+# ai: The album is phone photos of a screen with heavy moiré; uncertain readings say so.
 marino_deaths_1874 = death_records(
     "ГАРО", "627", "255", "213", "Эммануиловка", "Сергиевская", 1874,
     *death_month(Month.FEBRUARY,
@@ -40,9 +40,9 @@ marino_deaths_1874 = death_records(
                        deceased=person("Анастасія"), age=1,
                        relatives=[relative(person("Романъ", "Аникѣевъ", "Воробьевъ"), Relationship.FATHER)],
                        comment="причина не разобрана"),
-                 # Existing record (Мыльниковы extract). Book: «Деревни Марьиной солдатки Пела[гіи]
-                 # Мыльниковой сынъ Павелъ», 3, «отъ скарлатины».
-                 death(26, Gender.MALE, 26, 28,
+                 # ai: Existing record (Мыльниковы extract). Book: «Деревни Марьиной солдатки Пела[гіи]
+                 # ai: Мыльниковой сынъ Павелъ», 3, «отъ скарлатины».
+                 death(26, Gender.MALE, 26, 28, reviewed=False,
                        deceased=person("Павел", last_name_orig="Мыльников"), age=3,
                        relatives=[relative(person("Пелагея", last_name_orig="Мыльникова", status=SOLDIER_WIFE), Relationship.MOTHER)],
                        cause_of_death="?"),

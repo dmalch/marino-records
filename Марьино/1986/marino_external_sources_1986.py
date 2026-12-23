@@ -1,7 +1,7 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person,
                           wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, юбилейная картотека награждений 1986 г.
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, юбилейная картотека награждений 1986 г.
 
 marino_external_sources_1986 = external_source_records(
     "Марьино",
@@ -17,6 +17,6 @@ marino_external_sources_1986 = external_source_records(
         draft_date=EventDate(1941, Month.JUNE, 22),
         date=EventDate(1986, Month.AUGUST, 1),
         archive="ЦАМО",
-        archive_location="шкаф 28, ящик 10",
+        archive_location="шкаф 28, ящик 10", reviewed=False,
     ),
 )

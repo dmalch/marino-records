@@ -1,6 +1,6 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person, wwii_record)
 
-# WWII (ВОВ) участники — pamyat-naroda.ru, юбилейная картотека награждений 1985 г. (40-летие Победы).
+# ai: WWII (ВОВ) участники — pamyat-naroda.ru, юбилейная картотека награждений 1985 г. (40-летие Победы).
 
 marino_external_sources_1985 = external_source_records(
     "Марьино",
@@ -13,7 +13,7 @@ marino_external_sources_1985 = external_source_records(
         award_number="72",
         date=EventDate(1985, Month.APRIL, 6),
         archive="ЦАМО",
-        archive_location="шкаф 40, ящик 22",
+        archive_location="шкаф 40, ящик 22", reviewed=False,
     ),
     wwii_record(
         person("Василий", "Михайлович", "Коржавин", residence="Марьино"),
@@ -25,7 +25,7 @@ marino_external_sources_1985 = external_source_records(
         award_number="74",
         date=EventDate(1985, Month.APRIL, 6),
         archive="ЦАМО",
-        archive_location="шкаф 28, ящик 10",
+        archive_location="шкаф 28, ящик 10", reviewed=False,
     ),
     wwii_record(
         person("Иван", "Михайлович", "Коржавин", residence="Марьино"),
@@ -44,10 +44,10 @@ marino_external_sources_1985 = external_source_records(
             "Номер документа (74) и дата документа (06.04.1985) совпадают с записью Василия Михайловича "
             "Коржавина выше — типично для юбилейной картотеки, где один и тот же приказ/документ охватывает "
             "нескольких награждённых; расположение (шкаф/ящик) у них разное."
-        ),
+        ), reviewed=False,
     ),
-    # ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
-    # EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
+    # ai: ВОВ — pamyat-naroda.ru, добавлено 18.11.2026: люди, найденные в корпусе (реестр —
+    # ai: EXTERNAL_SOURCES.md и external_sources/vov_pamyat.tsv).
     wwii_record(
         person("Иван", "Васильевич", "Зрюев", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/podvig-chelovek_yubileinaya_kartoteka1514890972/",

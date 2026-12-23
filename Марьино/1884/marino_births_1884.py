@@ -2,9 +2,9 @@ from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birt
 from verso.ru.dsl.statuses import (MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE, SOLDIER,
                                    SOLDIER_WIFE)
 
-# Source: ГАРО ф.627 оп.255 д.305 (Сергиевская церковь с. Эммануиловка, 1884).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
-# This book writes the godparents' village.
+# ai: Source: ГАРО ф.627 оп.255 д.305 (Сергиевская церковь с. Эммануиловка, 1884).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: This book writes the godparents' village.
 marino_births_1884 = birth_records(
     "ГАРО", "627", "255", "305", "Эммануиловка", "Сергиевская", 1884,
     *birth_month(Month.JANUARY,
@@ -61,13 +61,13 @@ marino_births_1884 = birth_records(
                        comment="день рождения «16» написан поверх зачёркнутого"),
                  ),
     *birth_month(Month.DECEMBER,
-                 birth(18, Gender.MALE, 1, 2,
+                 birth(18, Gender.MALE, 1, 2, reviewed=False,
                        child=person("Николай"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),
                        god_parent1=person("Василий", "Данилов", "Гуляев", status=SOLDIER),
                        god_parent2=person("Варвара", "Яковлева", "Калугина", status=SOLDIER_WIFE)),
-                 birth(24, Gender.FEMALE, 6, 7,
+                 birth(24, Gender.FEMALE, 6, 7, reviewed=False,
                        child=person("Анна"),
                        father=person("Василий", "Степанов", "Черкасов"),
                        mother=person("Татьяна", "Акимова"),

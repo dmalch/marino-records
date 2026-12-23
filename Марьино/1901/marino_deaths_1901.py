@@ -3,8 +3,8 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import DECREPITUDE, SCARLATINA
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.503 (Сергиевская церковь с. Эммануиловка, 1901).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.503 (Сергиевская церковь с. Эммануиловка, 1901).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1901 = death_records(
     "ГАРО", "627", "255", "503", "Эммануиловка", "Сергиевская", 1901,
     *death_month(Month.JANUARY,
@@ -18,12 +18,12 @@ marino_deaths_1901 = death_records(
                        comment="родился 12 декабря 1900 г. (1900 м.№49); графа возраста в корешке"),
                  ),
     *death_month(Month.FEBRUARY,
-                 death(8, Gender.FEMALE, 13, 15,
+                 death(8, Gender.FEMALE, 13, 15, reviewed=False,
                        deceased=person("Агафья"), age=None,
                        relatives=[relative(person("Иоанн", "Симеонов", "Мыльников"), Relationship.FATHER)],
                        cause_of_death="?",
                        comment="возраст и причина смерти неразборчивы в источнике"),
-                 death(6, Gender.MALE, 14, 16,
+                 death(6, Gender.MALE, 14, 16, reviewed=False,
                        deceased=person("Иоанн"), age=None,
                        relatives=[relative(person("Георгий", "Иоаннов", "Мыльников"), Relationship.FATHER)],
                        cause_of_death=SCARLATINA, comment="возраст не указан в источнике"),

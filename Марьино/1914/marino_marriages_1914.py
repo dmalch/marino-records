@@ -2,7 +2,7 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.279 д.65 (Сергиевская церковь с. Эммануиловка, 1914).
+# ai: Source: ГАРО ф.627 оп.279 д.65 (Сергиевская церковь с. Эммануиловка, 1914).
 marino_marriages_1914 = marriage_records(
     "ГАРО", "627", "279", "65", "Эммануиловка", "Сергиевская", 1914,
     *marriage_month(Month.JANUARY,
@@ -15,14 +15,14 @@ marino_marriages_1914 = marriage_records(
                              witness4=person("Григорій", "", "Жильцовъ", comment="отчество в книге не записано; фамилия читается неуверенно")),
                     ),
     *marriage_month(Month.FEBRUARY,
-                    marriage(2, 7,
+                    marriage(2, 7, reviewed=False,
                              groom=person("Филипп", "Данилов", "Головачев"), groom_age=21, groom_marriage_num=1,
                              bride=person("Евдокия", "Андреева", "Самодурова", residence="Желанное"), bride_age=24, bride_marriage_num=1,
                              witness1=person("Леонтий", "Данилов", "Головачев"),
                              witness2=person("Егор", "Петров", "Лифанов"),
                              witness3=person("Егор", "Иванов", "Мыльников"),
                              witness4=person("Александр", "Иванов", "Романов")),
-                    marriage(3, 7,
+                    marriage(3, 7, reviewed=False,
                              groom=person("Яков", "Петров", "Минакин", residence="Шарик"), groom_age=20, groom_marriage_num=1,
                              bride=person("Варвара", "Григорьева", "Москалева", residence="Желанное"), bride_age=20, bride_marriage_num=1,
                              witness1=person("Иван", "Данилов", "Головачев"),
@@ -38,7 +38,7 @@ marino_marriages_1914 = marriage_records(
                              witness2=person("Никита", "Павловъ", "Грачевъ", side=Side.GROOM, comment="деревня не названа"),
                              witness3=person("Егоръ", "Гавриловъ", "Романовъ", side=Side.BRIDE, comment="деревня не названа"),
                              witness4=person("Алексѣй", "Васильевъ", "Калугинъ", side=Side.BRIDE, comment="деревня не названа")),
-                    marriage(6, 13,
+                    marriage(6, 13, reviewed=False,
                              groom=person("Иван", "Павлов", "Калугин"), groom_age="17л 11м", groom_marriage_num=1,
                              bride=person("Ирина", "Егорова", "Мыльникова"), bride_age=17, bride_marriage_num=1,
                              witness1=person("Николай", "Павлов", "Калугин"),

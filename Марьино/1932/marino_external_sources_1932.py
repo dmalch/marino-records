@@ -1,8 +1,8 @@
 from verso.ru.dsl import (EventDate, Month, WwiiDocumentType, external_source_records, person,
                           wwii_record)
 
-# WWII (ВОВ) участник — pamyat-naroda.ru. Учётно-послужная картотека офицера, событие 1932 г. (дата поступления на службу).
-# Мыльников Георгий Георгиевич — тот же человек, что и на карточке военнопленного под 1941/ (см. комментарий там).
+# ai: WWII (ВОВ) участник — pamyat-naroda.ru. Учётно-послужная картотека офицера, событие 1932 г. (дата поступления на службу).
+# ai: Мыльников Георгий Георгиевич — тот же человек, что и на карточке военнопленного под 1941/ (см. комментарий там).
 
 marino_external_sources_1932 = external_source_records(
     "Марьино",
@@ -19,6 +19,6 @@ marino_external_sources_1932 = external_source_records(
         archive="ЦАМО",
         comment=(
             "Дата окончания службы: 21.09.1957. "
-        ),
+        ), reviewed=False,
     ),
 )

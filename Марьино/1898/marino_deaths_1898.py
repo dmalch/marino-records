@@ -3,12 +3,12 @@ from verso.ru.dsl import (Gender, Month, RecordDefaults, Relationship, death, de
 from verso.ru.dsl.causes_of_death import COLD, COLIC, DECREPITUDE
 from verso.ru.dsl.statuses import PEASANT_FEMALE, PEASANT_MAIDEN, PEASANT_MALE, PEASANT_WIDOW
 
-# Source: ГАРО ф.627 оп.255 д.461 (Сергиевская церковь с. Эммануиловка, 1898).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.461 (Сергиевская церковь с. Эммануиловка, 1898).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
 marino_deaths_1898 = death_records(
     "ГАРО", "627", "255", "461", "Эммануиловка", "Сергиевская", 1898,
     *death_month(Month.MARCH,
-                 death(5, Gender.FEMALE, 5, 7,
+                 death(5, Gender.FEMALE, 5, 7, reviewed=False,
                        deceased=person("Гликерия", "Пантелеймонова", "Коржавина", status=PEASANT_MAIDEN), age=57,
                        cause_of_death=COLD),
                  death(6, Gender.MALE, 1, 2, reviewed=False,
@@ -25,7 +25,7 @@ marino_deaths_1898 = death_records(
                        comment="«вдова крестьянина Акилина Кириллова Свищева, по мужу Н…»; фамилия по мужу читается неуверенно — владелец предполагает «Нуненкова» (26.09.2026)"),
                  ),
     *death_month(Month.AUGUST,
-                 death(19, Gender.MALE, 9, 11,
+                 death(19, Gender.MALE, 9, 11, reviewed=False,
                        deceased=person("Иоанн"), age=1,
                        relatives=[relative(person("Алексей", "Акимов", "Коржавин"), Relationship.FATHER)],
                        cause_of_death=COLIC),

@@ -2,8 +2,8 @@ from verso.ru.dsl import (Month, RecordDefaults, Side, marriage, marriage_month,
                           person)
 from verso.ru.dsl.statuses import PEASANT_DAUGHTER_MAIDEN, PEASANT_FEMALE, PEASANT_MALE
 
-# Source: ГАРО ф.627 оп.255 д.282 (Сергиевская церковь с. Эммануиловка, 1882).
-# Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
+# ai: Source: ГАРО ф.627 оп.255 д.282 (Сергиевская церковь с. Эммануиловка, 1882).
+# ai: Read in full for Марьино on 2026-09-27; records added by that sweep are reviewed=False.
 marino_marriages_1882 = marriage_records(
     "ГАРО", "627", "255", "282", "Эммануиловка", "Сергиевская", 1882,
     *marriage_month(Month.JANUARY,
@@ -23,21 +23,21 @@ marino_marriages_1882 = marriage_records(
                              witness2=person("Никифоръ", "Уваровъ", "Мазаевъ", side=Side.GROOM),
                              witness3=person("Василій", "Степановъ", "Черкасовъ", side=Side.BRIDE),
                              witness4=person("Гавріилъ", "Сергѣевъ", "Калугинъ", side=Side.BRIDE)),
-                    marriage(4, 4,
+                    marriage(4, 4, reviewed=False,
                              groom=person("Григорий", "Данилов", "Головачев"), groom_age=18, groom_marriage_num=1,
                              bride=person("Феодосия", "Моисеева"), bride_age=18,
                              witness1=person("Казма", "Кириллов", "Свищев"),
                              witness2=person("Афанасий", "Матвеев", "Богачев"),
                              witness3=person("Петр", "Степанов", "Моисеев"),
                              witness4=person("Семен", "Иванов", "Мыльников")),
-                    marriage(10, 4,
+                    marriage(10, 4, reviewed=False,
                              groom=person("Андрей", "Михайлов", "Головачев"), groom_age=18, groom_marriage_num=1,
                              bride=person("Евдокия", "Васильева", "Калугина", residence="Жданная"), bride_age=21,
                              witness1=person("Тимофей", "Борисов", "Калугин"),
                              witness2=person("Иван", "Димитриев", "Мыльников"),
                              witness3=person("Степан", "Дмитриев", "Калугин"),
                              witness4=person("Димитрий", "Акимов", "Коржавенков")),
-                    marriage(13, 4,
+                    marriage(13, 4, reviewed=False,
                              groom=person("Даниил", "Дмитриев", "Головачев"), groom_age=20, groom_marriage_num=1,
                              bride=person("Васса", "Ефимова", "Морозова", residence="Золотая Поляна"), bride_age=21,
                              witness1=person("Егор", "Николаев", "Мыльников"),

@@ -1,24 +1,24 @@
 from verso.ru.dsl import Gender, Month, RecordDefaults, birth, birth_month, birth_records, person
 from verso.ru.dsl.statuses import MAIDEN, PEASANT_FEMALE, PEASANT_MALE, PEASANT_WIFE
 
-# Source: ГАРО ф.627 оп.255 д.411 (Сергиевская церковь с. Эммануиловка, 1894).
-# Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
-# Births name no village for the godparents; the default residence stands for them.
+# ai: Source: ГАРО ф.627 оп.255 д.411 (Сергиевская церковь с. Эммануиловка, 1894).
+# ai: Read in full for Марьино on 2026-09-26; records added by that sweep are reviewed=False.
+# ai: Births name no village for the godparents; the default residence stands for them.
 marino_births_1894 = birth_records(
     "ГАРО", "627", "255", "411", "Эммануиловка", "Сергиевская", 1894,
     *birth_month(Month.FEBRUARY,
-                 birth(6, Gender.MALE, 19, 22,
+                 birth(6, Gender.MALE, 19, 22, reviewed=False,
                        child=person("Иван"),
                        father=person("Иван", "Димитриев", "Мыльников"),
                        mother=person("Мария", "Гаврилова"),
                        god_parent1=person("Василий", "Иванов", "Мыльников"),
                        god_parent2=person("Агафия", "Гаврилова", "Галушкина")),
-                 birth(7, Gender.MALE, 23, 24,
+                 birth(7, Gender.MALE, 23, 24, reviewed=False,
                        child=person("Василий"),
                        father=person("Василий", "Иванов", "Мыльников"),
                        mother=person("Анастасия", "Данилова"),
                        god_parent1=person("Андрей", "Михайлов", "Головачев"),
-                       god_parent2=person("Анна", "Иванова", "Иничкова")), # в девичестве Мыльникова
+                       god_parent2=person("Анна", "Иванова", "Иничкова")), # ai: в девичестве Мыльникова
                  ),
     *birth_month(Month.MARCH,
                  birth(9, Gender.FEMALE, 1, 3, reviewed=False,
@@ -35,13 +35,13 @@ marino_births_1894 = birth_records(
                        god_parent2=person("Татіана", "Тимоѳеева", "Калугина", status=MAIDEN)),
                  ),
     *birth_month(Month.APRIL,
-                 birth(12, Gender.FEMALE, 12, 17,
+                 birth(12, Gender.FEMALE, 12, 17, reviewed=False,
                        child=person("Ирина"),
                        father=person("Семен", "Иванов", "Мыльников"),
                        mother=person("Наталия", "Васильева"),
                        god_parent1=person("Иван", "Димитриев", "Мыльников"),
                        god_parent2=person("Анастасия", "Егорова", "Мыльникова", status=MAIDEN)),
-                 birth(14, Gender.FEMALE, 14, 18,
+                 birth(14, Gender.FEMALE, 14, 18, reviewed=False,
                        child=person("Александра"),
                        father=person("Яков", "Феодотов", "Оськин"),
                        mother=person("Мария", "Данилова"),
@@ -49,16 +49,16 @@ marino_births_1894 = birth_records(
                        god_parent2=person("Дария", "Акимова", "Каржавина", status=MAIDEN)),
                  ),
     *birth_month(Month.NOVEMBER,
-                 birth(27, Gender.MALE, 9, 12,
+                 birth(27, Gender.MALE, 9, 12, reviewed=False,
                        child=person("Иван"),
                        father=person("Иван", "Егоров", "Телегин"),
                        mother=person("Параскева", "Григорьева"),
                        god_parent1=person("?н", "Семенов", "Мыльников", comment="имя неразборчиво (видно окончание «...н»), возможно «Иван»"),
                        god_parent2=person("Дария", "Никитина", "Воронкина")),
-                 birth(29, Gender.MALE, 17, 19,
+                 birth(29, Gender.MALE, 17, 19, reviewed=False,
                        child=person("Григорий"),
                        father=person("Митрофан", "Андреев", "Иничков", residence="Важная", comment="фамилия частично неразборчива: «[Инич]ков»"),
-                       mother=person("Анна", "Иванова"), # в девичестве Мыльникова
+                       mother=person("Анна", "Иванова"), # ai: в девичестве Мыльникова
                        god_parent1=person("?н", "Семенов", "Мыльников", comment="имя неразборчиво: «н?»"),
                        god_parent2=person("Матрена", "Андреева", "Иничкова", status=MAIDEN, comment="имя неразборчиво: «?трена», записано как «Матрена»")),
                  birth(26, Gender.MALE, 9, 12, reviewed=False,

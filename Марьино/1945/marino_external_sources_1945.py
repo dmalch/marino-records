@@ -44,6 +44,7 @@ marino_external_sources_1945 = external_source_records(
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987",
+        tag="b",
         birth_date=EventDate(1921),
         rank="ст. сержант",
         military_unit="316 отдельный батальон связи 36 гвардейского стрелкового корпуса",
@@ -56,6 +57,7 @@ marino_external_sources_1945 = external_source_records(
     wwii_record(
         person("Александр", "Михайлович", "Коржавин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero20142707",
+        tag="b",
         scan_file="scans/pamyat_033-0687572-0528_00000246.jpg",
         birth_date=EventDate(1920),
         rank="сержант",
@@ -74,6 +76,7 @@ marino_external_sources_1945 = external_source_records(
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987",
+        tag="c",
         scan_file=[
             "scans/pamyat_033-0687572-0511_00000356.jpg",
             "scans/pamyat_033-0687572-0511_00000457.jpg",
@@ -95,6 +98,7 @@ marino_external_sources_1945 = external_source_records(
     wwii_record(
         person("Федор", "Васильевич", "Коржавин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/podvig-chelovek_kartoteka1280604987",
+        tag="d",
         birth_date=EventDate(1921),
         rank="ст. сержант",
         document_type=WwiiDocumentType.AWARD_CARD,

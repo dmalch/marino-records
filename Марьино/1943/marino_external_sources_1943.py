@@ -30,6 +30,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Григорий", "Васильевич", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero104040550",
+        tag="b",
         scan_file="scans/pamyat_058-0018002-0075.jpg",
         birth_date=EventDate(1908),
         rank="ст. сержант",
@@ -50,6 +51,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Григорий", "Васильевич", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero104040550",
+        tag="c",
         scan_file="scans/pamyat_1504-0000002-0009.jpg",
         birth_date=EventDate(1908),
         rank="ст. сержант",
@@ -70,6 +72,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="e",
         birth_date=EventDate(1901),
         rank="красноармеец",
         military_unit="223 армейский запасной стрелковый полк",
@@ -85,6 +88,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="f",
         birth_date=EventDate(1901),
         rank="красноармеец",
         military_unit="223 армейский запасной стрелковый полк",
@@ -99,6 +103,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="g",
         rank="красноармеец",
         military_unit="223 армейский запасной стрелковый полк",
         casualty_reason="эвакуирован в тыл",
@@ -115,6 +120,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="h",
         scan_file="scans/pamyat_078-0530762-043067.jpg",
         birth_date=EventDate(1901),
         rank="красноармеец",
@@ -138,6 +144,7 @@ marino_external_sources_1943 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="i",
         birth_date=EventDate(1901),
         rank="красноармеец",
         military_unit="62 стрелковый полк 10 стрелковой дивизии",

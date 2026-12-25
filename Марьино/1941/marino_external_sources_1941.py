@@ -78,6 +78,7 @@ marino_external_sources_1941 = external_source_records(
     wwii_record(
         person("Василий", "Алексеевич", "Коржавин", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero101122104",
+        tag="b",
         scan_file="scans/pamyat_058-0018004-0597.jpg",
         birth_date=EventDate(1898),
         rank="красноармеец",

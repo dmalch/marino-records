@@ -69,7 +69,7 @@ marino_births_1872 = birth_records(
                        father=person("Михаилъ", "Кириловъ", "Свищевъ", status=PROPRIETOR_PEASANT_MALE),
                        mother=person("Іустинія", "Павлова", comment="имя читается неуверенно"),
                        god_parent1=person("Ѳеодоръ", "Ѳеодоровъ", "Кудрявцевъ", residence="Мануилово", status=PRIEST),
-                       god_parent3=person("Настасія", "Петрова", "Калугина", status=PEASANT_WIDOW)),
+                       god_parent3=person("Настасія", "Петрова", "Калугина", status=PEASANT_WIDOW, gender=Gender.FEMALE)),
                  birth(15, Gender.FEMALE, 22, 23,
                        child=person("Александра"),
                        father=person("Димитрій", "Григорьевъ", "Головачевъ", status=PROPRIETOR_PEASANT_MALE),

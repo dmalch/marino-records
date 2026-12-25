@@ -7,6 +7,7 @@ marino_external_sources_1944 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="j",
         birth_date=EventDate(1901),
         rank="красноармеец",
         military_unit="62 стрелковый полк 10 стрелковой дивизии",

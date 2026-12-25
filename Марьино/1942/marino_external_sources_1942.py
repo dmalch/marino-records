@@ -43,6 +43,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино", occupation="колхозник"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="b",
         scan_file="scans/pamyat_8519-0034918с-0035_00000321.jpg",
         birth_date=EventDate(1901),
         military_unit="223 армейский запасной стрелковый полк",
@@ -61,6 +62,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Павел", "Иванович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero104040724",
+        tag="b",
         scan_file="scans/pamyat_058-0018004-0152.jpg",
         birth_date=EventDate(1904),
         rank="красноармеец",
@@ -82,6 +84,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Павел", "Иванович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero104040724",
+        tag="c",
         scan_file="scans/pamyat_058-0018004-0597.jpg",
         birth_date=EventDate(1904),
         rank="красноармеец",
@@ -101,6 +104,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино", occupation="колхозник"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="c",
         scan_file="scans/pamyat_8519-0034918с-0058_00000039.jpg",
         birth_date=EventDate(1901),
         military_unit="223 армейский запасной стрелковый полк",
@@ -120,6 +124,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Николай", "Егорович", "Мыльников", residence="Марьино"),
         source_url="https://pamyat-naroda.ru/heroes/person-hero123010192",
+        tag="d",
         birth_date=EventDate(1901),
         rank="красноармеец",
         military_unit="367 отдельный инженерный батальон 16 армии, 11 гвардейской армии",
@@ -173,6 +178,7 @@ marino_external_sources_1942 = external_source_records(
     wwii_record(
         person("Михаил", "Алексеевич", "Коржавин", residence="Марьино", occupation="чернорабочий"),
         source_url="https://pamyat-naroda.ru/heroes/memorial-chelovek_vpp1992178347",
+        tag="b",
         scan_file="scans/pamyat_8502-0267373-0019.jpg",
         birth_date=EventDate(1900),
         rank="рядовой",

@@ -50,9 +50,17 @@ person("grigorij_petrovich_moiseev",
 # ai: В записи 1913 года (женская № 5) фамилия читается наполовину.
 person("ivan_petrovich_moiseev",
        mention("r1:Эммануиловка/627-255-190/1870/birth/m5/child", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-350/1888/marriage/5/groom", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-359/1889/birth/f32/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-378/1891/birth/f2/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-396/1893/birth/f9/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-411/1894/birth/m31/father", "ivan_petrovich_moiseev"),
        mention("r1:Эммануиловка/627-255-436/1896/marriage/4/witness3", "ivan_petrovich_moiseev"),
        mention("r1:Эммануиловка/627-255-452/1897/birth/m9/father", "ivan_petrovich_moiseev"),
        mention("r1:Эммануиловка/627-255-476/1899/birth/f29/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-518/1902/birth/f3/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-542/1904/birth/f14/father", "ivan_petrovich_moiseev"),
+       mention("r1:Эммануиловка/627-255-563/1906/birth/f31/father", "ivan_petrovich_moiseev"),
        mention("r1:Эммануиловка/627-279-17/1909/birth/f29/father", "ivan_petrovich_moiseev"),
        mention("r1:Эммануиловка/627-279-56/1913/birth/f5/godfather", "ivan_petrovich_ev"),
        reject=[Reject(Name(surname="?ев"))])
@@ -61,11 +69,19 @@ person("ivan_petrovich_moiseev",
 # ai: № 5, 17 лет). Тимофеевой она названа и в рождениях 1891–1894 и 1902–1909 годов; «Николаева»
 # ai: (1889, женская № 32), «Матвеева» (1897, мужская № 9) и «Михайлова» (1899, женская № 29),
 # ai: по-видимому, ошибки писца: муж везде тот же.
-person("stepanida_matveevna_moiseeva",
+person("stepanida_timofeevna_moiseeva",
+       mention("r1:Эммануиловка/627-255-350/1888/marriage/5/bride", "stepanida_timofeevna_kolina"),
+       mention("r1:Эммануиловка/627-255-359/1889/birth/f32/mother", "stepanida_nikolaevna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-378/1891/birth/f2/mother", "stepanida_timofeevna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-396/1893/birth/f9/mother", "stepanida_timofeevna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-411/1894/birth/m31/mother", "stepanida_timofeevna_moiseeva"),
        mention("r1:Эммануиловка/627-255-452/1897/birth/m9/mother", "stepanida_matveevna_moiseeva"),
        mention("r1:Эммануиловка/627-255-476/1899/birth/f29/mother", "stepanida_mihajlovna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-518/1902/birth/f3/mother", "stepanida_timofeevna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-542/1904/birth/f14/mother", "stepanida_timofeevna_moiseeva"),
+       mention("r1:Эммануиловка/627-255-563/1906/birth/f31/mother", "stepanida_timofeevna_moiseeva"),
        mention("r1:Эммануиловка/627-279-17/1909/birth/f29/mother", "stepanida_timofeevna_moiseeva"),
-       name=Name(aliases=["Михайловна", "Тимофеевна"]))
+       name=Name(patronymic="Тимофеевна", aliases=["Матвеевна", "Михайловна"]))
 
 # ai: В сказке 1858 года (двор 10) — «Василій Филатовъ» (33 года) и жена Анисья Спиридонова (32);
 # ai: они же родители Дарьи (рождение 1860, женская № 11). Поручитель 1876 года (№ 5): другого

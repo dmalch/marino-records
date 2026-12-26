@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "9b61b6a3691ef706402961372dfe678722b18660"
-made_at = "2026-12-25T23:40:00+00:00"
-verso_tag = "v0.1.92"
-verso_commit = "5745c8ebf6d13842fc7a455558d7e0c288c800f0"
+source_commit = "97c2475f60a5e18b1b4158ccead137705f1e09ff"
+made_at = "2026-12-26T21:40:00+00:00"
+verso_tag = "v0.1.94"
+verso_commit = "2f317de3bf77761f0fd9cf4cfee4ef09e6dfaef0"
 dsl_files = 172
 files = [
   ".github/workflows/ci.yml",
@@ -535,6 +535,7 @@ persons = [
   "stepanida_mihajlovna_epishkina",
   "stepanida_nikolaevna_kalugina",
   "stepanida_petrovna_moiseeva",
+  "stepanida_timofeevna_moiseeva",
   "tatjana_egorovna_telegina",
   "tatjana_grigorevna_shvejkina",
   "tatjana_iakimovna_korzhavenkova",

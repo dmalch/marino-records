@@ -5,11 +5,11 @@
 # A record changed without a review stays on Geni only if its line is rebound
 # (`verso review-ratchet --rebind`): the same call, number, sex and leaf, line for line.
 # file	fingerprint	record
-1858/marino_census_1858.py	fef648b096608e61	household 1, л. 416об-417
+1858/marino_census_1858.py	166a810f454086c0	household 1, л. 416об-417
 1858/marino_census_1858.py	866e023c939bd92f	household 2, л. 417об-418
-1858/marino_census_1858.py	d205ed97e2117268	household 3, л. 418об-419
-1858/marino_census_1858.py	5e54026db4d85965	household 4, л. 419об-420
-1858/marino_census_1858.py	37a804cd81ba8755	household 5, л. 419об-420
+1858/marino_census_1858.py	386f74f8c81d29c8	household 3, л. 418об-419
+1858/marino_census_1858.py	46bc5e5b327e5327	household 4, л. 419об-420
+1858/marino_census_1858.py	a76af6271b1b4acb	household 5, л. 419об-420
 1858/marino_census_1858.py	2d4953420d9848b2	household 6, л. 420об-421
 1858/marino_census_1858.py	1f9d40a1e5fa6408	household 7, л. 421об-422
 1858/marino_census_1858.py	d333f3416e5363f3	household 8, л. 421об-422
@@ -21,7 +21,7 @@
 1858/marino_census_1858.py	f8c885f5a525a320	household 14, л. 424об-425
 1858/marino_census_1858.py	c10f0d304f78e289	household 15, л. 425об-426
 1858/marino_census_1858.py	6ba8ab7867def62d	household 16, л. 425об-426
-1858/marino_census_1858.py	a3a8603e7b50023a	household 17, л. 426об-427
+1858/marino_census_1858.py	31c86ed8ba9127d8	household 17, л. 426об-427
 1858/marino_census_1858.py	214d504dd463ab75	household 18, л. 427об-428
 1858/marino_census_1858.py	77c2f9c042ed4ff2	household 19, л. 428об-429
 1858/marino_census_1858.py	b1e988bd5014005f	household 20, л. 428об-429
@@ -33,7 +33,6 @@
 1858/marino_census_1858.py	237c95e73aa66024	household 26, л. 431об-432
 1858/marino_census_1858.py	7a02fb7043f66c1c	household 27, л. 433об-434
 1858/marino_census_1858.py	3ec5018c9c52b86f	household 28, л. 433об-434
-1858/marino_census_1858.py	5a4846dffd219eaa	household 29, л. 434об-435
 1858/marino_census_1858.py	fc2e15238c981b48	household 30, л. 435об-436
 1858/marino_census_1858.py	00466530f9ef0717	household 31, л. 435об-436
 1858/marino_census_1858.py	7e11625fc3e906c1	household 32, л. 435об-436
@@ -55,7 +54,7 @@
 1858/marino_census_1858.py	50945496b23d2b96	household 48, л. 440об-441
 1858/marino_census_1858.py	10ed440215dff71f	household 49, л. 441об-442
 1858/marino_census_1858.py	daa49cf58c2314db	household 50, л. 441об-442
-1858/marino_census_1858.py	093cdf446774959f	household 51, л. 442об-443
+1858/marino_census_1858.py	72904547eeeb3770	household 51, л. 442об-443
 1858/marino_census_1858.py	d5a25a87d582d761	household 52, л. 443об-444
 1858/marino_census_1858.py	8d87d7c44ac129d3	household 53, л. 443об-444
 1858/marino_census_1858.py	80f240efa2ed8769	household 54, л. 444об-445

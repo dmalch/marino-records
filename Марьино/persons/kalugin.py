@@ -114,10 +114,10 @@ person("praskovja_pavlovna_kalugina",
        mention("r1:Марьино/12-1-2117/1858/household/20/member5", "praskovja_pavlovna_kalugina"),
        mention("r1:Эммануиловка/627-255-171/1863/death/f5/deceased", "praskovja_pavlovna"))
 
-# ai: Пасынок Егора Фёдоровича Калугина (сказка 1858 года, двор 1, 37½ лет); поручитель 1863 (№ 1),
+# ai: Приёмыш Егора Фёдоровича Калугина (сказка 1858 года, двор 1, 37½ лет); поручитель 1863 (№ 1),
 # ai: 1865 (№ 5) и 1872 (№ 6 и 8) годов.
 person("jakov_jakovlevich_kalugin",
-       mention("r1:Марьино/12-1-2117/1858/household/1/member4", "jakov_jakovlevich"),
+       mention("r1:Марьино/12-1-2117/1858/household/1/member4", "jakov_jakovlevich_kalugin"),
        mention("r1:Эммануиловка/627-255-171/1863/marriage/1/witness2", "jakov_jakovlevich_kalugin"),
        mention("r1:Эммануиловка/627-255-677/1864/marriage/5/witness4", "jakov_jakovlevich_kalugin"),
        mention("r1:Эммануиловка/627-255-173/1865/marriage/5/witness2", "jakov_jakovlevich_kalugin"),
@@ -127,7 +127,7 @@ person("jakov_jakovlevich_kalugin",
 # ai: Жена Якова Яковлевича (сказка 1858 года, двор 1, 36½ лет), восприемница 1863 года (женская №
 # ai: 22).
 person("anna_egorovna_kalugina",
-       mention("r1:Марьино/12-1-2117/1858/household/1/member11", "anna_egorovna"),
+       mention("r1:Марьино/12-1-2117/1858/household/1/member11", "anna_egorovna_kalugina"),
        mention("r1:Эммануиловка/627-255-171/1863/birth/f22/godmother", "anna_egorovna_kalugina"))
 
 # ai: Жена Григория Борисовича (сказка 1858 года, двор 1, 18½ лет), восприемница 1863 (мужская № 25)

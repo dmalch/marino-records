@@ -1,9 +1,9 @@
 # Последняя выгрузка из рабочего репозитория; files — всё, что вправе лежать в этом дереве.
 schema = 1
-source_commit = "c318556cb999f09e274e73ff0b068f64aa4a5b9b"
-made_at = "2026-12-29T00:09:25+00:00"
-verso_tag = "v0.1.99"
-verso_commit = "ea7f34ba1ca0a42c270c04a6c5daff5b3b5e3153"
+source_commit = "681d6f5235466f74ae13b911fac3c29b7eac9dba"
+made_at = "2026-12-31T15:26:04+00:00"
+verso_tag = "v0.1.104"
+verso_commit = "119eea500273a5d8536060046c63d2711d080b6c"
 dsl_files = 172
 files = [
   ".github/workflows/ci.yml",
@@ -222,6 +222,7 @@ files = [
   "Марьино/persons/inchikov.py",
   "Марьино/persons/inichkov.py",
   "Марьино/persons/ivanenkov.py",
+  "Марьино/persons/kalatilin.py",
   "Марьино/persons/kalugin.py",
   "Марьино/persons/kapygin.py",
   "Марьино/persons/kazekin.py",
@@ -402,6 +403,7 @@ persons = [
   "ivan_alekseevich_korzhavin",
   "ivan_dmitrievich_mylnikov",
   "ivan_dmitrievich_umotkin",
+  "ivan_egorovich_mylnikov",
   "ivan_egorovich_telegin",
   "ivan_grigorevich_kukushkin",
   "ivan_grigorevich_shvejkin",
@@ -420,6 +422,7 @@ persons = [
   "ivan_petrovich_moiseev",
   "ivan_semenovich_mylnikov",
   "ivan_sergeevich_morin",
+  "ivan_sevastjanovich_kalatilin",
   "ivan_stepanovich_muravev",
   "ivan_vasilevich_mylnikov",
   "ivan_vasilevich_mylnikov_1910",
@@ -563,6 +566,7 @@ persons = [
   "vasilij_egorovich_zrjuev",
   "vasilij_feofilaktovich_moiseev",
   "vasilij_grigorevich_bychkov",
+  "vasilij_ivanovich_kalatilin",
   "vasilij_ivanovich_mylnikov",
   "vasilij_ivanovich_mylnikov_1889",
   "vasilij_mihajlovich_vorobev",

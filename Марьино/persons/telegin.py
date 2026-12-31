@@ -19,7 +19,8 @@ person("ivan_egorovich_telegin",
        mention("r1:Эммануиловка/627-255-227/1876/marriage/15/groom", "ivan_egorovich_telegin"),
        mention("r1:Эммануиловка/627-255-282/1882/birth/m1/father", "ivan_egorovich_telegin"),
        mention("r1:Эммануиловка/627-255-378/1891/birth/m18/father", "ivan_egorovich_telegin"),
-       mention("r1:Эммануиловка/627-255-411/1894/birth/m27/father", "ivan_egorovich_telegin"))
+       mention("r1:Эммануиловка/627-255-411/1894/birth/m27/father", "ivan_egorovich_telegin"),
+       mention("r1:Марьино/12-1-2117/1858/household/29/member2", "ivan_egorovich_telegin"))
 
 person("nikita_grigorevich_telegin",
        mention("r1:Эммануиловка/627-255-476/1899/birth/m35/father", "nikita_grigorevich_telegin-motygin"),
@@ -51,11 +52,11 @@ person("anna_ivanovna_telegina",
        mention("r1:Эммануиловка/627-255-195/1871/death/f16/deceased", "anna_rodionovna_telegina"),
        name=Name(aliases=["Петровна", "Родионовна"]))
 
-# ai: В сказке 1858 года (двор 29, «Тельгины») — Егор Фёдоров (35½ лет) и жена Аксинья Феофанова
+# ai: В сказке 1858 года (двор 29) — Егор Фёдоров (35½ лет) и жена Аксинья Феофанова
 # ai: (35). Их дочь Татьяна (рождение 1864, женская № 2) погребена 15.05.1864 как дочь «Егора
 # ai: Кулешова»: Кулешовы — уличная фамилия Телегиных. Жена погребена в 1876 году (женская № 4).
 person("egor_fedorovich_telegin",
-       mention("r1:Марьино/12-1-2117/1858/household/29/member1", "egor_fedorovich_telgin"),
+       mention("r1:Марьино/12-1-2117/1858/household/29/member1", "egor_fedorovich_telegin"),
        mention("r1:Эммануиловка/627-255-677/1864/birth/f2/father", "egor_fedorovich_telegin"),
        mention("r1:Эммануиловка/627-255-677/1864/death/f9/relative1", "egor_kuleshov"),
        mention("r1:Эммануиловка/627-255-227/1876/death/f4/relative1", "egor_fedorovich_telegin"),
@@ -64,7 +65,7 @@ person("egor_fedorovich_telegin",
 # ai: Жена Егора Фёдоровича: в сказке 1858 года ей 35 лет, погребена 7.05.1876 (женская № 4),
 # ai: возраст записан 46 лет.
 person("ksenija_feofanovna_telegina",
-       mention("r1:Марьино/12-1-2117/1858/household/29/member4", "ksenija_feofanovna_telgina"),
+       mention("r1:Марьино/12-1-2117/1858/household/29/member4", "ksenija_feofanovna_telegina"),
        mention("r1:Эммануиловка/627-255-677/1864/birth/f2/mother", "ksenija_feofanovna_telegina"),
        mention("r1:Эммануиловка/627-255-227/1876/death/f4/deceased", "ksenija_feofanovna_telegina"),
        name=Name(aliases=["Тельгина"]))

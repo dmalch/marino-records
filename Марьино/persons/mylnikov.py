@@ -92,7 +92,8 @@ person("egor_ivanovich_mylnikov",
        mention("r1:Эммануиловка/627-279-8/1908/death/f6/relative1", "egor_ivanovich_mylnikov"),
        mention("r1:Эммануиловка/627-279-17/1909/birth/m24/father", "georgij_ivanovich_mylnikov"),
        mention("r1:Эммануиловка/627-279-47/1912/birth/f14/father", "egor_ivanovich_mylnikov"),
-       mention("r1:Эммануиловка/627-279-65/1914/birth/f23/father", "egor_ivanovich_mylnikov"))
+       mention("r1:Эммануиловка/627-279-65/1914/birth/f23/father", "egor_ivanovich_mylnikov"),
+       mention("r1:Эммануиловка/627-255-503/1901/death/m6/relative1", "georgij_ivanovich_mylnikov"))
 
 # ai: В сказке 1858 года (двор 17) — «Егоръ Николаевъ, приемышъ Алексея Абрамова», 11½ лет. Жених
 # ai: 1864 года «Егор Яковлев Мыльников», 18 лет, — он же: возраст сходится, а невеста, Пелагея
@@ -100,6 +101,7 @@ person("egor_ivanovich_mylnikov",
 # ai: — ошибка писца. Не позже 1874 года он стал солдатом, и невеста 1884 года (№ 6) — его вдова,
 # ai: «солдатка». Его погребения в книгах прихода нет: вероятно, умер на службе.
 person("egor_nikolaevich_mylnikov",
+       mention("r1:Марьино/12-1-2117/1858/household/17/member4", "egor_nikolaevich_mylnikov"),
        mention("r1:Эммануиловка/627-255-165/1860/birth/m9/godfather", "egor_nikolaevich_mylnikov"),
        mention("r1:Эммануиловка/627-255-677/1864/marriage/7/groom", "egor_jakovlevich_mylnikov"),
        mention("r1:Эммануиловка/627-255-195/1871/death/m4/relative1", "egor_nikolaevich_mylnikov"),
@@ -445,3 +447,10 @@ person("ivan_ivanovich_mylnikov_1908",
 person("ivan_vasilevich_mylnikov_1910",
        mention("r1:Эммануиловка/627-279-27/1910/birth/m25/child", "ivan_vasilevich_mylnikov"),
        mention("r1:Марьино/card/wwii/person-hero123331846/person", "ivan_vasilevich_mylnikov"))
+
+# ai: Сын Егора Ивановича и Татьяны Тимофеевны: родился в 1899 году (мужская № 2), погребён в 1901-м
+# ai: (мужская № 6), где отец назван Георгием. Один ребёнок — решение владельца, 31.12.2026.
+person("ivan_egorovich_mylnikov",
+       mention("r1:Эммануиловка/627-255-476/1899/birth/m2/child", "ivan_egorovich_mylnikov"),
+       mention("r1:Эммануиловка/627-255-503/1901/death/m6/deceased", "ivan_georgievich_mylnikov"),
+       reject=[Reject(Name(patronymic="Георгиевич"))])
